@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Субтитры съели шесть слов: yani, işte, hani, ya, şey, valla</title>
-<meta name="description" content="Шесть турецких слов, которые звучат в каждой сцене и пропадают из субтитров. Одна кухня, один пропавший бёрек, озвучка и 10 заданий.">
-<meta property="og:title" content="Субтитры съели шесть слов: yani, işte, hani, ya, şey, valla"><meta property="og:description" content="Шесть турецких слов, которые звучат в каждой сцене и пропадают из субтитров. Одна кухня, один пропавший бёрек, озвучка и 10 заданий."><meta property="og:image" content="https://stellasdeutsch-dev.github.io/turkce-dizi/media/og.jpg"><meta property="og:url" content="https://stellasdeutsch-dev.github.io/turkce-dizi/"><meta property="og:type" content="article">
+<meta name="description" content="Шесть турецких слов, которые звучат в каждой сцене и пропадают из субтитров. Одна кухня, один пропавший бёрек, шесть картинок с озвучкой и игра.">
+<meta property="og:title" content="Субтитры съели шесть слов: yani, işte, hani, ya, şey, valla"><meta property="og:description" content="Шесть турецких слов, которые звучат в каждой сцене и пропадают из субтитров. Одна кухня, один пропавший бёрек, шесть картинок с озвучкой и игра."><meta property="og:image" content="https://stellasdeutsch-dev.github.io/turkce-dizi/media/og.jpg"><meta property="og:url" content="https://stellasdeutsch-dev.github.io/turkce-dizi/"><meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#121316">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/ebgaramond-cyrillic.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="assets/fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
@@ -24,10 +24,10 @@ h2{font-size:clamp(36px,9.8vw,62px);line-height:.98;letter-spacing:-.034em}
 h3{font-size:clamp(25px,6.6vw,33px);line-height:1.08;letter-spacing:-.024em}
 .grey{color:var(--grey)}.nw{white-space:nowrap}[hidden]{display:none!important}
 .wrap{width:calc(100% - var(--m)*2);max-width:1296px;margin-inline:auto}
-.in{border-inline:1px dashed var(--line);padding:72px 14px}
+.in{border-inline:1px dashed var(--line);padding:56px 14px}
 section{border-bottom:1px dashed var(--line);position:relative;overflow-x:clip}
 .head{display:grid;gap:22px}.head .t{display:grid;gap:14px;font-size:18px}
-.gap{margin-top:40px}.st>*+*{margin-top:14px}
+.gap{margin-top:28px}.st>*+*{margin-top:14px}
 .dark{background:var(--night) var(--tex);color:#F3F3F2;border-color:#000}
 .dark .in{border-color:#303137}.dark .grey{color:#B2B2B6}
 /* шесть слов: один цвет на всей странице */
@@ -97,120 +97,84 @@ section:not(.dark) .btn.ghost:hover{border-color:#000}
 .clip>div:first-child{background:#2B2C32}.clip>div:last-child{font:400 15px/1 var(--sans);color:#B9B9BD;border-top:1px solid #000}
 .hole{display:inline-block;width:30px;height:20px;background:repeating-linear-gradient(135deg,#5b5c62 0 1px,transparent 1px 5px);border:1px dashed #6f7076}
 .ph{position:absolute;left:50%;top:0;bottom:0;width:2px;background:var(--red);z-index:2}.ph:before{content:"";position:absolute;left:-5px;top:0;width:12px;height:12px;background:var(--red)}
-.facts{display:grid;margin-inline:-14px}
-.facts div{padding:18px 14px;border-top:1px dashed #303137;display:grid;grid-template-columns:72px minmax(0,1fr);gap:14px;align-items:center;transition:background .2s}.facts div:hover{background:var(--night2)}
-.facts b{font:400 50px/1 var(--serif);letter-spacing:-.04em;font-variant-numeric:lining-nums}.facts span{color:#B9B9BD;line-height:1.35}
+
+
+
 /* один ответ, семь лиц */
-.long{height:420svh;margin-top:40px}
+.long{height:270svh;margin-top:28px}
 .stick{position:sticky;top:72px;height:min(640px,calc(100svh - 84px));display:grid;grid-template-rows:minmax(0,1fr) auto auto;border:1px solid var(--dl);background:#000}
 .stick .fr{min-height:0;overflow:hidden}
 .says{padding:12px 14px;display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:2px 10px;align-items:center}
 .says .big{font:500 clamp(29px,8.4vw,52px)/1.15 var(--serif);letter-spacing:-.03em}
-.says p{grid-column:1/-1;line-height:1.35}.says .real{font-size:18px;min-height:2.7em}.says .fake{color:#9C9CA1;font-size:15px}
+.says p{grid-column:1/-1;line-height:1.35}.says .real{font-size:21px;font-weight:500}.says .fake{color:#9C9CA1;font-size:15px}
 .seven{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--dl);border-top:1px solid var(--dl)}
 .seven button{min-height:44px;border:0;background:#17181C;color:#fff;font:500 18px/1 var(--serif);transition:background .2s,color .2s;padding:4px}
 .seven button:first-child{grid-column:span 2;font:500 15px/1 var(--sans)}.seven button:hover{background:#3a3b41}.seven button[aria-pressed=true]{background:var(--w,#fff);color:#000}
-/* сцена с субтитрами и без */
-.talk{border:1px solid var(--line2);background:rgba(255,255,255,.55)}.talk .tabs{border-width:0 0 1px}
-.dl{display:grid;grid-template-columns:48px minmax(0,1fr) 44px;gap:12px;align-items:center;padding:12px 14px;border-top:1px dashed var(--line);transition:background .2s}.dl:first-child{border-top:0}.dl:hover{background:#fff}
-.av{width:48px;height:51px}.dl i{font-style:normal;color:var(--grey);line-height:1.35;display:block}
-.talk.cut .k{color:transparent;background:repeating-linear-gradient(135deg,#B9BAC0 0 1px,transparent 1px 6px);box-shadow:inset 0 0 0 1px #B9BAC0}
 .k{transition:background-color .3s,color .3s}
-.verd{padding:16px 14px;border-top:1px solid var(--line2);background:var(--panel);min-height:5.6em}
-/* слова */
-.wt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
-.wt button{min-height:60px;border:1px solid transparent;background:var(--w);font:500 clamp(24px,7vw,34px)/1 var(--serif);letter-spacing:-.02em;transition:translate .25s var(--ease),background .2s,color .2s;color:#15161A}
-.wt button:hover{translate:0 -3px}.wt button[aria-pressed=true]{background:#000;color:var(--w)}
-.wp{display:grid;border:1px solid var(--line2);margin-top:10px;background:#fff}
-.wp .l{background:var(--w) var(--tex);padding:20px 16px;display:grid;gap:14px;align-content:start;color:#15161A;min-width:0}
-.wp .wd{display:flex;justify-content:space-between;align-items:center;gap:12px}.wp .wd b{font:400 clamp(78px,23vw,150px)/1.16 var(--serif);letter-spacing:-.05em}
-.wp .job{font:400 clamp(25px,6.8vw,32px)/1.12 var(--serif);letter-spacing:-.02em}
-.wp .say{background:rgba(255,255,255,.7);border-color:#15161A}.wp .say:hover,.wp .say.on{background:#000}
-.pos{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;font-size:15px;line-height:1.2;text-align:center}.pos span{border:1px dashed rgba(20,21,24,.6);min-height:44px;display:grid;place-items:center}.pos .on{background:#15161A;color:#fff;border-style:solid}
-.wp .r{padding:4px 16px 8px}.wp .r>div{padding:16px 0 8px;border-top:1px dashed var(--line2)}.wp .r>div:first-child{border-top:0}
-/* одно имя */
-.mv{display:grid;gap:10px}
-.mv button{border:1px solid var(--dl);background:var(--night2);color:#fff;text-align:left;padding:18px 16px;display:grid;gap:10px;transition:background .2s,border-color .2s;min-width:0}.mv button:hover{background:#2a2b31;border-color:#85868c}
-.mv .nm{display:flex;align-items:baseline;gap:.22em;font:400 clamp(38px,11vw,60px)/1.1 var(--serif);letter-spacing:-.03em;white-space:nowrap}.mv .nm.rev{flex-direction:row-reverse;justify-content:flex-end}
-.mv .mean{line-height:1.35;min-height:2.7em;color:#D5D5D8}.mv .go{display:flex;gap:8px;align-items:center;font-weight:500;font-size:16px}
-/* карточки с переворотом */
-.flips{display:grid;gap:10px}.fl{perspective:1100px;min-height:250px;display:grid}
-.fl .inn{display:grid;transform-style:preserve-3d;transition:transform .6s var(--ease)}.fl.on .inn{transform:rotateY(180deg)}
-.face{grid-area:1/1;backface-visibility:hidden;-webkit-backface-visibility:hidden;border:1px dashed var(--line2);padding:18px 16px;display:flex;flex-direction:column;gap:10px;background:var(--panel) var(--tex);position:relative;transition:background-color .2s}
-.face:before{content:"";position:absolute;right:0;top:0;border:9px solid;border-color:#000 #000 transparent transparent}
-.fl:hover .face{background-color:#ECEDF1}.face.bk,.fl:hover .face.bk{transform:rotateY(180deg);background-color:#fff}
-.face h3{padding-right:20px}.face .bad{font:400 31px/1.2 var(--serif);color:var(--err)}.face .bad s{text-decoration-thickness:2px}
-.face .turn{margin-top:auto;border:0;background:none;padding:0;min-height:44px;display:flex;align-items:center;gap:9px;font-weight:500;transition:color .2s}.face .turn:hover{color:var(--red)}
-.face .g{display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:10px;align-items:center;font:400 27px/1.2 var(--serif);letter-spacing:-.02em}
-/* двойники */
-.exc{display:grid;gap:10px}.exc article{border:1px solid var(--line2);background:rgba(255,255,255,.55);padding:18px 16px;display:grid;gap:10px;align-content:start;transition:background .2s}.exc article:hover{background:#fff}
-.morph{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;font:400 clamp(34px,9.4vw,50px)/1.1 var(--serif);letter-spacing:-.03em}.morph small{font:400 16px/1.3 var(--sans);letter-spacing:-.01em;color:var(--grey)}
-.morph em{font-style:normal;display:inline-block}.st1{border-bottom:4px solid var(--red)}
-/* счётчик */
-.cnt6{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
-.cnt6 button{border:0;background:var(--w);color:#15161A;min-height:104px;padding:12px;display:flex;justify-content:space-between;align-items:flex-end;font:400 30px/1 var(--serif);letter-spacing:-.02em;transition:translate .2s var(--ease),filter .2s}.cnt6 button:hover{translate:0 -3px;filter:brightness(1.07)}.cnt6 button:active{translate:0 2px}
-.cnt6 b{font:400 60px/.8 var(--serif);letter-spacing:-.04em;font-variant-numeric:lining-nums}
-.cr{display:grid;gap:12px;margin-top:12px;align-items:center}.cr p{min-height:3em}
-.algo{display:grid;counter-reset:a}.algo li{counter-increment:a;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:center;padding:14px 0;border-top:1px dashed #44454b;font:400 clamp(21px,5.6vw,25px)/1.22 var(--serif);letter-spacing:-.015em}
-.algo li:before{content:counter(a);width:44px;height:44px;background:#fff;color:#000;display:grid;place-items:center;font:500 18px/1 var(--mono)}
-/* упражнения */
-.tasks{display:grid;gap:12px}.tk{border:1px solid var(--line2);background:rgba(255,255,255,.6);padding:18px 14px;display:grid;gap:14px;align-content:start;min-width:0}
-.tk h3{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:center;font-size:24px}
-.num{width:40px;height:40px;background:#000;color:#fff;display:grid;place-items:center;font:500 17px/1 var(--mono);letter-spacing:0;transition:background .3s}.tk.no .num{background:var(--err)}
-.sent{font:400 clamp(25px,6.7vw,31px)/1.32 var(--serif);letter-spacing:-.02em}
-.gapx{display:inline-block;min-width:2.6em;border-bottom:2px solid;text-align:center;line-height:1.15}.gapx.k{border-bottom:0;min-width:0}
-.pick{display:flex;flex-wrap:wrap;gap:8px}.pick button{min-height:48px;padding:8px 16px;border:1px solid var(--line2);background:#fff;font-size:18px;line-height:1.2;transition:background .2s,color .2s,border-color .2s}
-.pick button:hover{background:var(--panel)}.pick button.sel,.pick button.right{background:#000;color:#fff;border-color:#000}.pick button.right:after{content:" ✓";font-size:.8em}.pick button.wrong{background:var(--errb);color:var(--err);border-color:var(--err)}
-.pick.w button,.pick button[lang=tr]{font:400 23px/1.2 var(--serif);padding:8px 12px}
-.tk input{width:100%;min-height:52px;border:1px solid var(--line2);background:#fff;padding:8px 14px;font-size:20px;transition:border-color .2s}.tk input:hover{border-color:#000}
-.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}.row .btn{min-height:52px;padding:8px 18px}
-.slot{min-height:62px;border:1px dashed var(--line2);padding:6px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
-.bins{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}.bins>div{border:1px solid var(--line2);padding:8px;min-height:110px;display:grid;gap:8px;align-content:start}.bins>div .btn{min-height:46px;padding:6px;font-size:16px;width:100%}.bins .pick{gap:6px}.bins .pick button{padding:6px 10px;min-height:44px;font-size:20px}
-.why{background:var(--panel);padding:13px 14px;line-height:1.45}.why b.v{display:block;font:500 21px/1.25 var(--serif);margin-bottom:3px}.ok .why{background:#fff;box-shadow:inset 0 0 0 1px #000}.no .why{background:#F8E1DC}
-.score{background:#000;color:#fff;padding:22px 16px;display:grid;gap:14px;margin-top:12px}.score .n{font:400 clamp(64px,18vw,110px)/.85 var(--serif);letter-spacing:-.04em;font-variant-numeric:lining-nums}.score .btn{justify-self:start}
-/* шпаргалка и развязка */
-.sheet{display:grid;border:1px solid var(--line2);background:#fff}.sheet>div{padding:16px 14px;border-top:1px dashed var(--line2);display:grid;gap:8px;align-content:start;transition:background .2s}.sheet>div:first-child{border-top:0}.sheet>div:hover{background:var(--paper)}.sheet .k{font:500 34px/1.1 var(--serif);justify-self:start}.sheet i{font:400 21px/1.25 var(--serif)}
-.fin{display:grid;border:1px solid var(--dl);background:#000}.fin .fr{aspect-ratio:4/3;background:#1F5652;position:relative;overflow:hidden;display:grid;place-items:end center}.catbig{width:74%}
-.curt{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr;border:0;padding:0;background:none}.curt i{background:repeating-linear-gradient(90deg,#A82C1F 0 22px,#932316 22px 40px);transition:transform .9s var(--ease)}.curt span{position:absolute;left:50%;top:50%;translate:-50% -50%;background:#fff;color:#000;padding:14px 20px;font-weight:500;white-space:nowrap;transition:background .2s,color .2s}.curt:hover span{background:#000;color:#fff}
-.fin.open .curt{pointer-events:none}.fin.open .curt i:first-child{transform:translateX(-101%)}.fin.open .curt i:nth-child(2){transform:translateX(101%)}.fin.open .curt span{visibility:hidden}
-.fin .tx{padding:20px 16px;display:grid;gap:12px;align-content:center}
+.lead{font-size:19px;line-height:1.4;max-width:40ch}
+/* шесть картинок */
+.six{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.wd6{border:0;background:var(--w);color:#15161A;padding:10px 12px 12px;text-align:left;display:grid;grid-template-columns:minmax(0,1fr) 22px;align-content:start;gap:2px 6px;min-width:0;position:relative;transition:translate .25s var(--ease),filter .2s}
+.wd6:hover{translate:0 -4px;filter:brightness(1.05)}.wd6>.ic{grid-column:2;grid-row:2;align-self:center}.wd6.on>.ic{animation:pulse .7s infinite alternate}
+.pic{grid-column:1/-1;width:100%;height:auto}.wd6 .w{font:500 clamp(34px,10vw,50px)/1.05 var(--serif);letter-spacing:-.035em}.wd6 .m{grid-column:1/-1;font-weight:600;line-height:1.2}
+.wd6 .f{grid-column:1/-1;border-top:1px dashed rgba(20,21,24,.5);margin-top:8px;padding-top:8px;display:grid;gap:2px}.wd6 .f b{font:500 20px/1.15 var(--serif);letter-spacing:-.015em}.wd6 .f i{font-style:normal;font-size:15px;line-height:1.25}
+.pic g{transform-box:fill-box;transform-origin:50% 50%}
+.p-i @keyframes nud{to{transform:translateX(9px)}}
+.p-h @keyframes lid{from{transform:translateY(8px)}to{transform:translateY(-5px) rotate(-7deg)}}
+.p-a @keyframes wav{from{transform:scale(.72)}}
+.p-s .p-s .mv:nth-of-type(2){animation-delay:.2s}.p-s .mv:nth-of-type(3){animation-delay:.4s}@keyframes dot{50%{opacity:.15}}
+.p-v @keyframes vow{from{transform:rotate(-6deg)}to{transform:rotate(6deg)}}
+.p-y @keyframes crs{from{transform:scale(.82)}}
+/* игра */
+.gm{border:1px solid var(--dl);background:var(--night2);display:grid}.gm .fr{height:min(290px,38svh);overflow:hidden;position:relative;background:#1F5652;display:grid;place-items:end center}.gm .fr .scn{position:absolute;inset:0}
+.catbig{width:min(74%,360px);height:auto}.gm .catbig{visibility:hidden}.gm.cat1 .scn{visibility:hidden}.gm.cat1 .catbig{visibility:visible}
+.curt{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr;border:0;padding:0;background:none;pointer-events:none}.curt i{background:repeating-linear-gradient(90deg,#A82C1F 0 22px,#932316 22px 40px);transition:transform .8s var(--ease)}.curt i:first-child{transform:translateX(-101%)}.curt i:nth-child(2){transform:translateX(101%)}
+.curt span{position:absolute;left:50%;top:50%;translate:-50% -50%;background:#fff;color:#000;padding:14px 20px;font-weight:500;white-space:nowrap;visibility:hidden;transition:background .2s,color .2s}.shut .curt{pointer-events:auto}.shut .curt i{transform:none!important}.shut .curt span{visibility:visible}.curt:hover span{background:#000;color:#fff}
+.gb{padding:16px 14px 18px;display:grid;gap:10px;align-content:center;min-height:340px}.dots{display:grid;grid-template-columns:repeat(6,1fr);gap:4px}.dots:empty{display:none}.dots i{height:6px;background:#44454c;transition:background .3s}.dots .c{background:#fff}.dots .d{background:var(--v)}.dots .e{background:#E0705F}
+.gl{display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:10px;align-items:center;min-height:48px}.gs{font:500 clamp(29px,8.2vw,44px)/1.15 var(--serif);letter-spacing:-.025em}.gs:empty{display:none}.shut .gl,.cat1 .gl{display:none}
+.gapx{display:inline-block;min-width:2.2em;border-bottom:2px solid;line-height:1.1}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.g3 button{min-height:62px;border:0;background:var(--w);color:#15161A;font:500 28px/1 var(--serif);letter-spacing:-.02em;transition:translate .2s var(--ease),opacity .3s}.g3 button:hover{translate:0 -3px}.g3 .dim{opacity:.28}.g3 button:disabled{cursor:default;translate:none}
+.gv{display:grid;gap:10px;min-height:56px;align-items:center}.gv p{font-weight:500}.gv p:has(a){display:grid;gap:10px}.gv p:empty{display:none}
 footer{background:#080808;color:#B5B5B8}footer .in{border-color:#2a2a2a;padding-block:30px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}footer a{transition:color .2s;min-height:44px;display:inline-flex;align-items:center}footer a:hover{color:#fff}
-@media(min-width:760px) and (max-width:1079px){.mv .nm{font-size:42px}.wp .wd b{font-size:112px}#timur h2{font-size:40px}#timur .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:36px;align-items:start}#timur .two .gap{margin-top:0}}
+@media(min-width:760px) and (max-width:1079px){#timur h2{font-size:40px}#timur .two,#final .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:36px;align-items:center}:is(#timur,#final) .two .gap{margin-top:0}}
 @media(max-width:374px){.top .btn{display:none}}
-@media(min-width:560px){.cta{grid-template-columns:auto auto;justify-content:start}.wt{grid-template-columns:repeat(6,minmax(0,1fr))}.cnt6{grid-template-columns:repeat(3,1fr)}.seven{grid-template-columns:repeat(8,minmax(0,1fr))}.cr{grid-template-columns:1fr auto}}
-@media(min-width:760px){:root{--m:32px}body{font-size:18px}.in{padding:104px 36px}.hero .in{padding:130px 36px 0;gap:40px}.tv,.facts{margin-inline:-36px}.sbt{min-height:112px}.clip{width:330px;grid-template-rows:72px 50px}.clip>div{font-size:26px;padding:0 18px}.clip>div:last-child{font-size:17px}.hole{width:44px}
-.facts{grid-template-columns:repeat(3,1fr)}.facts div{border-left:1px dashed #303137;grid-template-columns:auto minmax(0,1fr);padding:24px}.facts div:first-child{border-left:0}.facts b{font-size:64px}
-.says{padding:18px 24px}.dl{grid-template-columns:64px minmax(0,1fr) 44px;padding:14px 22px;gap:20px}.av{width:64px;height:68px}.verd{padding:20px 22px;min-height:4.4em}
-.mv,.exc{grid-template-columns:1fr 1fr}.mv button{padding:24px}.flips{grid-template-columns:1fr 1fr}.exc article{padding:26px 24px}.tasks{grid-template-columns:1fr 1fr}.tk{padding:24px 22px}.sheet{grid-template-columns:repeat(3,1fr)}.sheet>div{border-left:1px dashed var(--line2);padding:22px 20px}.sheet>div:nth-child(3n+1){border-left:0}.sheet>div:nth-child(-n+3){border-top:0}
-.wp{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}.wp .l{padding:28px 26px;align-content:space-between}.wp .r{padding:10px 26px}.fin{grid-template-columns:1.15fr 1fr}.fin .tx{padding:32px}.score{padding:34px 30px}.head .t{font-size:19px}}
-@media(min-width:1080px){.menu{display:none}.top .bar nav{display:flex}.top .bar{height:62px;padding:0 9px 0 14px}.top .btn{font-size:15px;padding:6px 16px}.drop{display:none}.in{padding:128px 60px}
-.hero .in{padding:118px 60px 0}.hero .hd{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:50px;align-items:end}.hero .sub{margin-top:0}.tv,.facts{margin-inline:-60px}.hero .fr{aspect-ratio:auto;height:min(560px,56svh)}
+@media(min-width:560px){.cta{grid-template-columns:auto auto;justify-content:start}.seven{grid-template-columns:repeat(8,minmax(0,1fr))}}
+@media(min-width:760px){:root{--m:32px}body{font-size:18px}.in{padding:88px 36px}.hero .in{padding:130px 36px 0;gap:40px}.tv,.sbt{min-height:112px}.clip{width:330px;grid-template-rows:72px 50px}.clip>div{font-size:26px;padding:0 18px}.clip>div:last-child{font-size:17px}.hole{width:44px}
+
+.says{padding:18px 24px}
+
+.head .t{font-size:19px}}
+@media(min-width:1080px){.menu{display:none}.top .bar nav{display:flex}.top .bar{height:62px;padding:0 9px 0 14px}.top .btn{font-size:15px;padding:6px 16px}.drop{display:none}.in{padding:104px 60px}
+.hero .in{padding:118px 60px 0}.hero .hd{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:50px;align-items:end}.hero .sub{margin-top:0}.tv,.hero .fr{aspect-ratio:auto;height:min(560px,56svh)}
 .head{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 60px;align-items:start}.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:60px;align-items:center}.two>.gap{margin-top:0}
 .stick{grid-template-columns:1.1fr 1fr;grid-template-rows:minmax(0,1fr) auto;top:90px;height:min(660px,calc(100svh - 110px))}.stick .fr{grid-row:1/3}.says{align-content:center;padding:30px 36px;gap:14px}.says .real{font-size:22px}.says .fake{font-size:17px}.seven{grid-template-columns:repeat(4,1fr)}.seven button{min-height:60px;font-size:22px}
-.mv{grid-template-columns:repeat(4,1fr)}.mv .nm{font-size:38px}.mv button{padding:22px 18px}.flips{grid-template-columns:repeat(3,1fr)}.cnt6 button{min-height:132px}}
+}
+@media(min-width:760px){.six{grid-template-columns:repeat(3,1fr);gap:12px}.wd6{padding:16px 18px 18px}.gm{grid-template-columns:1.1fr 1fr}.gm .fr{height:auto;min-height:430px}.gb{padding:30px 32px;min-height:430px}.gv p:has(a){grid-template-columns:auto auto;justify-content:start}}
+@media(min-width:1080px){.six{gap:16px}.pic{max-width:270px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.long{height:auto}.stick{position:relative;top:0}}
+
+.wd6 .m{margin-top:5px}.st>.lead{margin-top:18px}.tl li:first-child{border-top:0}.tl ul{margin-top:0!important}
+.lead{text-wrap:balance}.wd6 .m{margin-top:8px;line-height:1.3}
 .loud{border:1px solid var(--dl);background:var(--night2);min-width:0}.loud .tabs{border-width:0 0 1px}.loud .tabs button{font-size:15px;padding:8px 3px}
-.lw{display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:12px;align-items:center;padding:20px 14px 8px}.lt{font:500 clamp(28px,7.8vw,44px)/1.14 var(--serif);letter-spacing:-.025em;min-height:3.45em;display:flex;align-items:center;flex-wrap:wrap;align-content:center;gap:0 .24em}
+.lw{display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:12px;align-items:center;padding:20px 14px 8px}.lt{font:500 clamp(28px,7.8vw,44px)/1.14 var(--serif);letter-spacing:-.025em;min-height:2.4em;display:flex;align-items:center;flex-wrap:wrap;align-content:center;gap:0 .24em}
 .bars{display:flex;align-items:center;gap:3px;height:84px;padding:0 14px}.bars i{flex:1;height:100%;background:#F3F3F2;transform:scaleY(.1);transition:transform .45s var(--ease),background .3s}
-.lr{padding:8px 14px 18px;min-height:5.4em;color:#C9C9CC}
-.film{display:grid;gap:12px}.vid{position:relative;border:1px solid var(--line2);padding:0;background:#000;display:block;width:100%;overflow:hidden}.vid img,.vid video{width:100%;height:auto;transition:scale .5s var(--ease)}.vid:hover img{scale:1.02}
+.lr{padding:8px 14px 18px;min-height:4.2em;color:#C9C9CC}
+.vid{position:relative;border:1px solid var(--line2);padding:0;background:#000;display:block;width:100%;overflow:hidden}.vid img,.vid video{width:100%;height:auto;transition:scale .5s var(--ease)}.vid:hover img{scale:1.02}
 .pl{position:absolute;left:50%;top:50%;translate:-50% -50%;background:#fff;color:#000;display:flex;gap:10px;align-items:center;padding:13px 18px;font-weight:500;line-height:1.2;width:max-content;max-width:88%;transition:background .2s,color .2s}.vid:hover .pl{background:var(--red);color:#fff}.vid.go .pl{display:none}
-.prg{display:grid;border:1px solid var(--line2);background:rgba(255,255,255,.55)}.prg li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:2px 14px;padding:16px 14px;border-top:1px dashed var(--line2);align-items:baseline;transition:background .2s}.prg li:first-child{border-top:0}.prg li:hover{background:#fff}
-.prg b{font:400 48px/.95 var(--serif);letter-spacing:-.04em;font-variant-numeric:lining-nums;grid-row:1/3}.prg p{margin-top:4px;color:#4d4e53;line-height:1.4}
-@media(max-width:759px){.prg h3{font-size:23px}}
-.gal{display:grid;gap:14px}.br{border:1px solid var(--line2);background:#fff;min-width:0;transition:translate .3s var(--ease)}.br:hover{translate:0 -4px}.br img{width:100%;height:auto}.br figcaption{padding:12px 14px;border-top:1px solid #E2E2E4;line-height:1.4}
-.lvl{display:grid;border:1px solid var(--dl)}.lo{display:grid}.lo button{min-height:56px;text-align:left;padding:12px 14px;border:0;border-top:1px dashed var(--dl);background:none;color:#fff;line-height:1.25;transition:background .2s,color .2s}.lo button:first-child{border-top:0}.lo button:hover{background:#2a2b31}.lo button[aria-pressed=true]{background:#fff;color:#000}
-.lv2{background:var(--night2);border-top:1px solid var(--dl);display:grid;align-content:end}.stairs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;align-items:end;height:180px;padding:14px 14px 0}.stairs i{font:500 17px/1 var(--mono);font-style:normal;letter-spacing:0;background:#3A3B41;color:#fff;display:grid;place-items:end center;padding-bottom:10px;transition:background .3s,color .3s}.stairs i:nth-child(1){height:24%}.stairs i:nth-child(2){height:39%}.stairs i:nth-child(3){height:54%}.stairs i:nth-child(4){height:69%}.stairs i:nth-child(5){height:84%}.stairs i:nth-child(6){height:100%}.stairs i.on{background:var(--y);color:#000}.stairs i.w{background:#85733A}
-.lx{background:#fff;color:#000;padding:18px 14px;display:grid;gap:6px;min-height:176px;align-content:start}
-.me{border:1px solid var(--line2);background:#fff;padding:10px}.me img{width:100%;height:auto}
+.br{border:1px solid var(--line2);background:#fff;min-width:0;transition:translate .3s var(--ease)}.br:hover{translate:0 -4px}.br img{width:100%;height:auto}.br figcaption{padding:12px 14px;border-top:1px solid #E2E2E4;line-height:1.4}
+.lvl{border:1px solid var(--dl);background:var(--night2)}.stairs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;align-items:end;height:min(250px,32svh);padding:14px 12px 0}.stairs button{border:0;font:500 18px/1 var(--mono);letter-spacing:0;background:#3A3B41;color:#fff;display:grid;place-items:end center;padding:0 0 12px;transition:background .3s,color .3s}.stairs button:hover{background:#fff;color:#000}.stairs button:nth-child(1){height:24%}.stairs button:nth-child(2){height:39%}.stairs button:nth-child(3){height:54%}.stairs button:nth-child(4){height:69%}.stairs button:nth-child(5){height:84%}.stairs button:nth-child(6){height:100%}.stairs .on{background:var(--y);color:#000}.stairs .w{background:#85733A}
+.lx{background:#fff;color:#000;padding:16px 14px;display:grid;gap:6px;min-height:128px;align-content:center}
+.lvl+.vid{margin-top:12px;border-color:var(--dl)}
+.n3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--dl);margin-top:12px}.n3 li{padding:14px 8px;text-align:center;border-left:1px dashed var(--dl);display:grid;gap:6px;align-content:start;transition:background .2s}.n3 li:first-child{border-left:0}.n3 li:hover{background:var(--night2)}.n3 b{font:400 clamp(38px,11.5vw,84px)/.95 var(--serif);letter-spacing:-.04em;font-variant-numeric:lining-nums}.n3 span{font-size:15px;line-height:1.25;color:#C9C9CC}
+.me{border:1px solid var(--line2);background:#fff;padding:10px}.me img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 62%}
 .rvs{display:grid;gap:12px;margin-top:16px;align-items:start}.rvs figure{border:1px solid var(--line2);background:#fff;padding:10px;transition:translate .3s var(--ease)}.rvs figure:hover{translate:0 -4px}.rvs img{width:100%;height:auto}
 .tic{display:grid;background:var(--paper) var(--tex);color:var(--ink)}.tl,.tp{padding:22px 16px;min-width:0}.tl ul{display:grid;margin-top:12px}.tl li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:12px;align-items:center;padding:12px 0;border-top:1px dashed var(--line2);line-height:1.35}
 .tp{border-top:2px dashed #15161A;display:grid;gap:12px;align-content:center;position:relative}.tp:before,.tp:after{content:"";position:absolute;width:22px;height:22px;background:var(--night);top:-12px;rotate:45deg}.tp:before{left:-11px}.tp:after{right:-11px}
 .sum{font:400 clamp(74px,22vw,124px)/.9 var(--serif);letter-spacing:-.05em;font-variant-numeric:lining-nums}.tp .grey{color:var(--grey);font-size:16px}.dark .tic .btn.ghost:hover{background:#fff;border-color:#000}
 .acc{border:1px solid var(--dl);margin-top:16px}.acc details{border-top:1px dashed var(--dl)}.acc details:first-child{border-top:0}.acc summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) 24px;gap:12px;align-items:center;padding:16px 14px;transition:background .2s}.acc summary::-webkit-details-marker{display:none}.acc summary:hover{background:#2a2b31}.acc summary .ic{transition:rotate .3s}.acc details[open] summary .ic{rotate:45deg}.acc p{padding:0 14px 18px;color:#C9C9CC;max-width:74ch}
-.last{background:var(--red) var(--tex);color:#fff}.last .in{border-color:#E08578;display:grid;gap:20px}.last p{font-size:20px;max-width:48ch}.last .btn{background:#fff;color:#000;border-color:#fff}.last .btn:hover{background:#000;color:#fff;border-color:#000}.last .btn.ghost{background:none;color:#fff;border-color:#fff}.last .btn.ghost:hover{background:#fff;color:#000;border-color:#fff!important}
-@media(min-width:760px){.loud .tabs button{font-size:17px}.lw{padding:30px 26px 10px}.bars{padding-inline:26px;height:110px}.lr{padding:12px 26px 26px;min-height:4.6em}.prg{grid-template-columns:repeat(2,minmax(0,1fr))}.prg li{padding:24px 22px;grid-template-columns:minmax(0,1fr);gap:8px;align-content:start}.prg li:nth-child(2){border-top:0}.prg li:nth-child(even){border-left:1px dashed var(--line2)}.prg b{font-size:72px;grid-row:auto}.sum{font-size:104px}.gal{grid-template-columns:1fr 1fr;gap:20px}.lvl{grid-template-columns:1fr 1.1fr}.lo button{padding:14px 22px}.lv2{border-top:0;border-left:1px solid var(--dl)}.stairs{height:240px;padding:22px 22px 0}.lx{padding:22px}.rvs{grid-template-columns:1fr 1fr}.tic{grid-template-columns:1.1fr 1fr}.tl,.tp{padding:34px}.tp{border-top:0;border-left:2px dashed #15161A}.tp:before{left:-12px;top:-11px}.tp:after{right:auto;left:-12px;top:auto;bottom:-11px}.acc summary{padding:20px 22px}.acc p{padding:0 22px 24px}}
-@media(min-width:1080px){.prg{grid-template-columns:repeat(3,minmax(0,1fr))}.prg li{padding:28px 26px}.prg b{font-size:84px}.sum{font-size:124px}.prg li:nth-child(3){border-top:0}.prg li:nth-child(even){border-left:0}.prg li:not(:nth-child(3n+1)){border-left:1px dashed var(--line2)}.film{grid-template-columns:2.2fr 1fr;gap:36px;align-items:center}.me{max-width:520px}}
+.last{background:var(--red) var(--tex);color:#fff}.last .in{border-color:#E08578;display:grid;gap:20px}.last .catbig{margin-inline:auto}.last .cta{margin-top:22px}.last p{font-size:20px;max-width:48ch}.last .btn{background:#fff;color:#000;border-color:#fff}.last .btn:hover{background:#000;color:#fff;border-color:#000}.last .btn.ghost{background:none;color:#fff;border-color:#fff}.last .btn.ghost:hover{background:#fff;color:#000;border-color:#fff!important}
+@media(min-width:760px){.loud .tabs button{font-size:17px}.lw{padding:30px 26px 10px}.bars{padding-inline:26px;height:110px}.lr{padding:12px 26px 26px;min-height:4.6em}.sum{font-size:104px}.stairs{height:300px;gap:10px;padding:24px 24px 0}.stairs button{font-size:24px}.n3 span{font-size:18px}.n3 li{padding:26px 14px}.lx{padding:22px}.rvs{grid-template-columns:1fr 1fr}.tic{grid-template-columns:1.1fr 1fr}.tl,.tp{padding:34px}.tp{border-top:0;border-left:2px dashed #15161A}.tp:before{left:-12px;top:-11px}.tp:after{right:auto;left:-12px;top:auto;bottom:-11px}.acc summary{padding:20px 22px}.acc p{padding:0 22px 24px}}
+@media(min-width:1080px){.sum{font-size:124px}.me{max-width:520px}}
 </style>
 <script defer src="assets/gsap-bundle.min.js"></script>
 </head>
@@ -229,16 +193,16 @@ footer{background:#080808;color:#B5B5B8}footer .in{border-color:#2a2a2a;padding-
 
 <header class="top"><div class="wrap">
 <div class="bar"><a class="logo" href="#start"><img src="favicon.svg" width="28" height="28" alt="">Alterna</a>
-<nav aria-label="Разделы"><a href="#chto">Суть</a><a href="#scena">Сцена</a><a href="#slova">Слова</a><a href="#mesto">Место</a><a href="#oshibki">Ошибки</a><a href="#zadaniya">Задания</a><a href="#alterna">Вся система</a></nav>
+<nav aria-label="Разделы"><a href="#chto">Керем</a><a href="#slova">Шесть слов</a><a href="#igra">Игра</a><a href="#alterna">Живая речь</a><a href="#uroven">Уровень</a></nav>
 <button class="menu" aria-expanded="false" aria-controls="drop"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg><span>Разделы</span></button>
-<a class="btn blk" href="#zadaniya">Задания</a>
+<a class="btn blk" href="#cena">Вся Alterna</a>
 <div class="prog" aria-hidden="true"><i class="k-y"></i><i class="k-i"></i><i class="k-h"></i><i class="k-a"></i><i class="k-s"></i><i class="k-v"></i></div></div>
 <nav class="drop" id="drop" hidden aria-label="Все разделы"></nav>
 </div></header>
 <main>
 <section class="hero dark" id="start"><div class="wrap in">
-<div class="hd"><h1>Субтитры съели шесть слов</h1><div><p class="sub">У меня есть сериал. В сериале пропал бёрек. Три человека минуту кричат на кухне. Внизу написано: “Я не ел”. Остальное субтитры оставили себе.</p>
-<div class="cta"><a class="btn" href="#chto">Вернуть слова <svg class="ic" aria-hidden="true"><use href="#i-go"/></svg></a><a class="btn ghost" href="#zadaniya">Сразу к 10 заданиям</a></div></div></div>
+<div class="hd"><h1>Субтитры съели шесть слов</h1><div><p class="sub">Пропал бёрек. Керем оправдывается как может. Внизу написано: “Я не ел”.</p>
+<div class="cta"><a class="btn" href="#chto">Вернуть слова <svg class="ic" aria-hidden="true"><use href="#i-go"/></svg></a></div></div></div>
 <div class="tv" id="tv" data-mood="calm"><div class="fr"><svg class="scn " viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M-400-200H1200V700H-400z" fill="#1F5652"/><path d="M-400 300H1200v140H-400z" fill="#184643"/>
 <path d="M262 28h276v196H262z" fill="#0F2F2D"/><path d="M272 38h256v176H272z" fill="#F0A35E"/><path d="M372 86h60v60h-60z" class="sun" fill="#DC4C34"/><path d="M272 150h256v64H272z" fill="#2C5479"/><path d="M272 150l20-8 26 4 18-14h14v-34h5v34h16l16 10 22-4v14z" fill="#7A3B3A"/><path d="M300 162h228M330 162v-46M470 162v-46M300 160q15-30 30-44 70 70 140 0 20 24 58 42" fill="none" stroke="#141518" stroke-width="4"/><path class="boat" d="M300 188h44l-8 12h-28zM314 178h16v10h-16z" fill="#EFE7D6"/><path d="M396 38h8v176h-8zM262 214h276v12H262z" fill="#0F2F2D"/>
 <path d="M30 40h180v120H30zM590 40h180v120H590z" fill="#C8763A"/><path d="M118 40h4v120h-4zM678 40h4v120h-4z" fill="#9C5626"/><path d="M104 94h8v16h-8zM128 94h8v16h-8zM664 94h8v16h-8zM688 94h8v16h-8z" fill="#3A1F12"/>
@@ -263,11 +227,10 @@ footer{background:#080808;color:#B5B5B8}footer .in{border-color:#2a2a2a;padding-
 <path d="M-400 440H1200v260H-400z" fill="#6B3724"/><path d="M-400 440H1200v10H-400z" fill="#8C4C33"/><path d="M330 448h140l-14 16H344z" fill="#F4F0E6"/><path d="M372 440h8v5h-8zM410 441h10v5h-10zM436 439h6v6h-6z" fill="#C98A2E"/></svg></div>
 <div class="sbt" aria-live="off"><b id="hT" lang="tr"><span class="k k-v">Valla</span> yemedim.</b><span id="hR">Субтитр: Я не ел.</span></div>
 <div class="line" aria-hidden="true"><div class="ph"></div><div class="trk" id="trk"></div></div></div>
-<div class="facts"><div><b data-n="6">6</b><span>слов: yani, işte, hani, ya, şey, valla</span></div><div><b data-n="18">18</b><span>значений, каждое с примером и озвучкой</span></div><div><b data-n="10">10</b><span>заданий в конце, с объяснением каждой ошибки</span></div></div>
 </div></section>
 
-<section class="dark" id="chto" data-nav="Один ответ, семь смыслов"><div class="wrap in">
-<div class="head"><h2>Керем семь раз говорит одно и то же. И ни разу одинаково</h2><div class="t"><p>Бёрека нет. Керема спрашивают. Керем отвечает: <span lang="tr">yemedim</span>. Я не ел.</p><p class="grey">Потом он начинает добавлять к этому по одному слову. Субтитр не меняется. Меняется Керем.</p></div></div>
+<section class="dark" id="chto" data-nav="Семь ответов Керема"><div class="wrap in">
+<h2>Один ответ. Семь Керемов</h2>
 <div class="long" id="long"><div class="stick" id="stick" data-mood="calm"><div class="fr"><svg class="scn close" viewBox="262 100 280 290" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M-400-200H1200V700H-400z" fill="#1F5652"/><path d="M-400 300H1200v140H-400z" fill="#184643"/>
 <path d="M262 28h276v196H262z" fill="#0F2F2D"/><path d="M272 38h256v176H272z" fill="#F0A35E"/><path d="M372 86h60v60h-60z" class="sun" fill="#DC4C34"/><path d="M272 150h256v64H272z" fill="#2C5479"/><path d="M272 150l20-8 26 4 18-14h14v-34h5v34h16l16 10 22-4v14z" fill="#7A3B3A"/><path d="M300 162h228M330 162v-46M470 162v-46M300 160q15-30 30-44 70 70 140 0 20 24 58 42" fill="none" stroke="#141518" stroke-width="4"/><path class="boat" d="M300 188h44l-8 12h-28zM314 178h16v10h-16z" fill="#EFE7D6"/><path d="M396 38h8v176h-8zM262 214h276v12H262z" fill="#0F2F2D"/>
 <path d="M30 40h180v120H30zM590 40h180v120H590z" fill="#C8763A"/><path d="M118 40h4v120h-4zM678 40h4v120h-4z" fill="#9C5626"/><path d="M104 94h8v16h-8zM128 94h8v16h-8zM664 94h8v16h-8zM688 94h8v16h-8z" fill="#3A1F12"/>
@@ -280,125 +243,71 @@ footer{background:#080808;color:#B5B5B8}footer .in{border-color:#2a2a2a;padding-
 <g class="crumbs" fill="#C98A2E"><path d="M70 262h8v6h-8zM92 284h6v6h-6zM150 270h9v6h-9zM170 292h6v6h-6zM84 304h7v6h-7zM128 298h8v6h-8z"/></g>
 <g class="hand"><path d="M172 330l12-62h38l10 62z" fill="#D8CBB0"/><path d="M184 270v-34h8v-20h8v18h4v-22h8v22h4v-16h8v52z" fill="#E3AE87"/></g></g></g>
 <path d="M-400 440H1200v260H-400z" fill="#6B3724"/><path d="M-400 440H1200v10H-400z" fill="#8C4C33"/><path d="M330 448h140l-14 16H344z" fill="#F4F0E6"/><path d="M372 440h8v5h-8zM410 441h10v5h-10zM436 439h6v6h-6z" fill="#C98A2E"/></svg></div>
-<div class="says"><div class="big" id="sT" lang="tr">Yemedim.</div><button class="say" id="sS" data-say="Yemedim." aria-label="Послушать фразу Керема"><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><p class="real" id="sR">Я не ел. Просто факт, как в учебнике.</p><p class="fake">В субтитрах всё это время: “Я не ел”.</p></div>
+<div class="says"><div class="big" id="sT" lang="tr">Yemedim.</div><button class="say" id="sS" data-say="Yemedim." aria-label="Послушать фразу Керема"><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><p class="real" id="sR">Просто факт</p><p class="fake">В субтитрах: “Я не ел”</p></div>
 <div class="seven" id="seven"></div></div></div>
-<p class="gap" style="font-size:20px;max-width:62ch">Такие слова называют частицами. Сами по себе они почти ничего не значат. Зато говорят, что человек чувствует, пока произносит остальное.</p>
 </div></section>
 
-<section id="scena" data-nav="Что пропадает"><div class="wrap in">
-<div class="head"><h2>Куда они деваются</h2><div class="t"><p>Субтитр живёт на экране пару секунд. Места мало. Переводчик оставляет то, без чего непонятно, кто кого убил. Остальное выбрасывает.</p><p>Кто кого убил, теперь понятно. Кто при этом врёт, уже нет.</p></div></div>
-<div class="talk gap" id="talk"><div class="tabs"><button aria-pressed="false">Как в субтитрах</button><button aria-pressed="true">Как на кухне</button></div><div id="dls"></div><p class="verd" id="verd" aria-live="polite"></p></div>
+<section id="slova" data-nav="Шесть слов в картинках"><div class="wrap in">
+<div class="head"><h2>Вот они, все шесть</h2><p class="lead">Нажми, послушай. Потом сделай скриншот.</p></div>
+<div class="six gap"><button class="wd6 k-i say2" data-say="İşte evimiz!" aria-label="işte: вот. Послушать: İşte evimiz!"><svg class="pic p-i" viewBox="0 0 160 112" aria-hidden="true"><path d="M96 54h52v46H96z" fill="#FFF8EA"/><path d="M88 56l34-34 34 34z" fill="#A93327"/><path d="M114 74h16v26h-16z" fill="#1F5652"/><path d="M134 62h9v9h-9zM101 62h9v9h-9z" fill="#2C5479"/><g class="mv"><path d="M0 60h22v30H0z" fill="#5E4A86"/><path d="M22 62h28v28H22z" fill="#E3AE87"/><path d="M46 62h32v10H46z" fill="#E3AE87"/><path d="M30 52h12v12H30z" fill="#C98E68"/></g></svg><span class="w" lang="tr">işte</span><span class="m">вот</span><span class="f"><b lang="tr">İşte evimiz!</b><i>Вот наш дом!</i></span><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><button class="wd6 k-h say2" data-say="Hani hediyem?" aria-label="hani: ну и где?. Послушать: Hani hediyem?"><svg class="pic p-h" viewBox="0 0 160 112" aria-hidden="true"><path d="M38 60h84v42H38z" fill="#FFF8EA"/><path d="M72 60h16v42H72z" fill="#A93327"/><path d="M46 60h68v8H46z" fill="#15161A"/><g class="mv"><path d="M32 36h96v14H32z" fill="#FFF8EA"/><path d="M72 36h16v14H72z" fill="#A93327"/><path d="M80 36L58 20h18l4 10 4-10h18z" fill="#A93327"/></g></svg><span class="w" lang="tr">hani</span><span class="m">ну и где?</span><span class="f"><b lang="tr">Hani hediyem?</b><i>Ну и где мой подарок?</i></span><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><button class="wd6 k-a say2" data-say="Söyledim ya!" aria-label="ya: же!. Послушать: Söyledim ya!"><svg class="pic p-a" viewBox="0 0 160 112" aria-hidden="true"><path d="M24 46h24v32H24z" fill="#A93327"/><path d="M48 46l44-24v80L48 78z" fill="#FFF8EA"/><path d="M32 78h14l6 24H38z" fill="#15161A"/><g class="mv"><path d="M104 46l14-10M106 62h22M104 78l14 10" stroke="#15161A" stroke-width="8" fill="none"/><path d="M132 26l16-12M138 62h18M132 98l16 12" stroke="#15161A" stroke-width="8" fill="none"/></g></svg><span class="w" lang="tr">ya</span><span class="m">же!</span><span class="f"><b lang="tr">Söyledim ya!</b><i>Я же сказал!</i></span><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><button class="wd6 k-s say2" data-say="Şey... ben görmedim." aria-label="şey: э-э.... Послушать: Şey... ben görmedim."><svg class="pic p-s" viewBox="0 0 160 112" aria-hidden="true"><path d="M18 18h124v62H76l-22 22V80H18z" fill="#FFF8EA"/><g class="mv"><path d="M42 42h16v16H42z" fill="#15161A"/></g><g class="mv"><path d="M72 42h16v16H72z" fill="#15161A"/></g><g class="mv"><path d="M102 42h16v16h-16z" fill="#15161A"/></g></svg><span class="w" lang="tr">şey</span><span class="m">э-э...</span><span class="f"><b lang="tr">Şey... ben görmedim.</b><i>Ну... я не видел.</i></span><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><button class="wd6 k-v say2" data-say="Valla bilmiyorum." aria-label="valla: честно. Послушать: Valla bilmiyorum."><svg class="pic p-v" viewBox="0 0 160 112" aria-hidden="true"><g class="mv"><path d="M54 84h50v26H54z" fill="#FFF8EA"/><path d="M58 52h42v34H58z" fill="#E3AE87"/><path d="M58 20h9v34h-9zM69 12h9v42h-9zM80 14h9v40h-9zM91 22h9v32h-9z" fill="#E3AE87"/><path d="M100 60l16-14 7 8-23 24z" fill="#E3AE87"/><path d="M66 64h26" stroke="#C98E68" stroke-width="4"/></g><path d="M24 96h8v7h-8zM36 84h7v6h-7zM128 94h8v7h-8zM120 82h6v6h-6zM18 80h6v6h-6z" fill="#A9561C"/></svg><span class="w" lang="tr">valla</span><span class="m">честно</span><span class="f"><b lang="tr">Valla bilmiyorum.</b><i>Честно, не знаю.</i></span><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><button class="wd6 k-y say2" data-say="Yani et yemiyorum." aria-label="yani: то есть. Послушать: Yani et yemiyorum."><svg class="pic p-y" viewBox="0 0 160 112" aria-hidden="true"><path d="M14 92l12-46 26 16z" fill="#DD7A2B"/><path d="M26 46l-6-18 12 6 8-14 4 18 14 4-12 10z" fill="#2F7A4C"/><path d="M68 56h20v7H68zM68 70h20v7H68z" fill="#15161A"/><path d="M102 44h36l14 16-10 30h-34l-12-20z" fill="#A93327"/><path d="M112 54h22l6 8-5 14h-18l-8-10z" fill="#D96A58"/><path d="M118 60h10v8h-10z" fill="#FFF8EA"/><g class="mv"><path d="M98 38l56 56M154 38L98 94" stroke="#15161A" stroke-width="9" fill="none"/></g></svg><span class="w" lang="tr">yani</span><span class="m">то есть</span><span class="f"><b lang="tr">Yani et yemiyorum.</b><i>То есть мясо не ем.</i></span><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button></div>
 </div></section>
 
-<section id="slova" data-nav="Шесть слов по одному"><div class="wrap in">
-<div class="head"><h2>Шесть слов по одному</h2><div class="t"><p>Точного перевода у них нет. У них есть работа. Одно тянет время, другое хлопает дверью.</p><p>Поэтому смотри не на перевод, а на то, зачем слово пришло.</p></div></div>
-<div class="gap"><div class="wt" id="wt" lang="tr"></div><div class="wp" id="wp"></div></div>
+<section class="dark" id="igra" data-nav="Игра: что скажет Керем"><div class="wrap in">
+<h2>Помоги Керему оправдаться</h2>
+<div class="gm gap" id="gm" data-mood="stall"><div class="fr"><svg class="scn close" viewBox="262 100 280 290" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M-400-200H1200V700H-400z" fill="#1F5652"/><path d="M-400 300H1200v140H-400z" fill="#184643"/>
+<path d="M262 28h276v196H262z" fill="#0F2F2D"/><path d="M272 38h256v176H272z" fill="#F0A35E"/><path d="M372 86h60v60h-60z" class="sun" fill="#DC4C34"/><path d="M272 150h256v64H272z" fill="#2C5479"/><path d="M272 150l20-8 26 4 18-14h14v-34h5v34h16l16 10 22-4v14z" fill="#7A3B3A"/><path d="M300 162h228M330 162v-46M470 162v-46M300 160q15-30 30-44 70 70 140 0 20 24 58 42" fill="none" stroke="#141518" stroke-width="4"/><path class="boat" d="M300 188h44l-8 12h-28zM314 178h16v10h-16z" fill="#EFE7D6"/><path d="M396 38h8v176h-8zM262 214h276v12H262z" fill="#0F2F2D"/>
+<path d="M30 40h180v120H30zM590 40h180v120H590z" fill="#C8763A"/><path d="M118 40h4v120h-4zM678 40h4v120h-4z" fill="#9C5626"/><path d="M104 94h8v16h-8zM128 94h8v16h-8zM664 94h8v16h-8zM688 94h8v16h-8z" fill="#3A1F12"/>
+<g transform="translate(446 130) scale(.86)"><g class="cat"><path class="tail" d="M96 88h26V56h10v42H96z" fill="#C86F2B"/><path d="M28 98V52h58l14 22v24z" fill="#DD8337"/><path d="M10 14l12 10h24l12-10v40L46 66H22L10 54z" fill="#DD8337"/><path d="M20 34h8v8h-8zM40 34h8v8h-8z" fill="#17130F"/><path d="M31 44h6v5h-6z" fill="#7A2F22"/><path d="M62 52h6v14h-6zM76 52h6v14h-6zM30 24h8v7h-8z" fill="#A9561C"/></g></g><g transform="translate(282 118)"><g class="ch c-k"><path d="M6 330V250l58-34h112l58 34v80z" fill="#EFE7D6"/><path d="M92 214l28 34 28-34-8-10H100z" fill="#D8CBB0"/><path d="M98 172h44v42l-22 24-22-24z" fill="#C98E68"/>
+<path d="M60 98h12v30H60zM168 98h12v30h-12z" fill="#C98E68"/><path d="M70 66h100v88l-24 34H94l-24-34z" fill="#E3AE87"/><path d="M62 98V50l20-20h80l18 20v48h-10V72H72v26z" fill="#1F1715"/>
+<g class="eyes"><path d="M86 104h26v14H86zM128 104h26v14h-26z" fill="#fff"/><g class="pup"><path d="M94 104h11v14H94zM136 104h11v14h-11z" fill="#1A1512"/></g></g>
+<path class="bl" d="M82 90h32v7H82z" fill="#1F1715"/><path class="br" d="M126 90h32v7h-32z" fill="#1F1715"/>
+<path d="M118 112l-9 26h16" fill="none" stroke="#C98E68" stroke-width="4"/><path d="M92 146h56l-7 12H99z" fill="#1F1715"/>
+<path class="mo m-line" d="M104 166h32" stroke="#8F3B33" stroke-width="5" fill="none"/><path class="mo m-open" d="M104 162h32v14h-32z" fill="#4A1512"/><path class="mo m-wide" d="M98 161h44l-6 22h-32z" fill="#4A1512"/><path class="mo m-skew" d="M102 170l16-3 20-6" stroke="#8F3B33" stroke-width="5" fill="none"/><path class="mo m-smile" d="M100 162l10 8h20l10-8" stroke="#8F3B33" stroke-width="5" fill="none"/>
+<g class="crumbs" fill="#C98A2E"><path d="M70 262h8v6h-8zM92 284h6v6h-6zM150 270h9v6h-9zM170 292h6v6h-6zM84 304h7v6h-7zM128 298h8v6h-8z"/></g>
+<g class="hand"><path d="M172 330l12-62h38l10 62z" fill="#D8CBB0"/><path d="M184 270v-34h8v-20h8v18h4v-22h8v22h4v-16h8v52z" fill="#E3AE87"/></g></g></g>
+<path d="M-400 440H1200v260H-400z" fill="#6B3724"/><path d="M-400 440H1200v10H-400z" fill="#8C4C33"/><path d="M330 448h140l-14 16H344z" fill="#F4F0E6"/><path d="M372 440h8v5h-8zM410 441h10v5h-10zM436 439h6v6h-6z" fill="#C98A2E"/></svg><svg viewBox="-10 -6 160 120" class="catbig" aria-hidden="true"><path d="M-10 98h160v16H-10z" fill="#8C4C33"/><g class="cat"><path class="tail" d="M96 88h26V56h10v42H96z" fill="#C86F2B"/><path d="M28 98V52h58l14 22v24z" fill="#DD8337"/><path d="M10 14l12 10h24l12-10v40L46 66H22L10 54z" fill="#DD8337"/><path d="M20 34h8v8h-8zM40 34h8v8h-8z" fill="#17130F"/><path d="M31 44h6v5h-6z" fill="#7A2F22"/><path d="M62 52h6v14h-6zM76 52h6v14h-6zM30 24h8v7h-8z" fill="#A9561C"/><g class="crumbs" fill="#F2C76B"><path d="M14 52h6v5h-6zM48 54h7v5h-7zM32 62h6v5h-6zM58 92h7v5h-7zM6 92h8v5H6z"/></g></g></svg><button class="curt" id="curt" disabled aria-label="Открыть занавес и узнать, кто съел бёрек"><i></i><i></i><span>Кто съел бёрек?</span></button></div>
+<div class="gb"><div class="dots" id="gD" aria-hidden="true"></div><h3 id="gH"></h3><div class="gl"><p class="gs" id="gS" lang="tr"></p><button class="say" id="gP" aria-label="Послушать фразу"><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button></div><p class="grey" id="gR"></p><div class="g3" id="gO" lang="tr"></div><div class="gv" aria-live="polite"><p id="gV"></p><button class="btn" id="gN" hidden>Дальше <svg class="ic" aria-hidden="true"><use href="#i-go"/></svg></button></div></div></div>
 </div></section>
-
-<section class="dark" id="mesto" data-nav="Место в фразе"><div class="wrap in">
-<div class="head"><h2>Слово переехало, и Керем уже другой</h2><div class="t"><p>Берём одно имя. Керем. Ставим слово слева. Потом справа.</p><p class="grey">Керем тот же, в той же рубашке. А отношение к нему меняется. Нажми на карточку.</p></div></div>
-<div class="mv gap" id="mv"></div>
-<p class="gap grey">Слева слово чаще открывает мысль: показывает, зовёт, уточняет. Справа закрывает: вздыхает, соглашается, ставит точку.</p>
-</div></section>
-
-<section id="oshibki" data-nav="Где ошибаются"><div class="wrap in">
-<div class="head"><h2>Где наши попадаются</h2><div class="t"><p>Слова короткие, и кажется, что ставить их можно куда угодно. Можно. Только потом на тебя смотрят.</p></div></div>
-<div class="flips gap" id="flips"></div>
-</div></section>
-
-<section id="dvojniki" data-nav="Двойники"><div class="wrap in">
-<div class="head"><h2>Двойники</h2><div class="t"><p>Выглядят так же, а играют другую роль. На них спотыкаются даже те, кто шесть слов уже знает.</p></div></div>
-<div class="exc gap">
-<article><div class="morph"><span lang="tr"><em>iş</em> + <em>te</em></span><small>iş это работа, -te это “на”</small></div><h3>İşte, который на работе</h3><div class="ex"><button class="say" data-say="Kerem bugün işte." aria-label="Послушать: Kerem bugün işte."><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><div><b class="tr" lang="tr">Kerem bugün <span class="k k-i">işte</span>.</b><i>Керем сегодня на работе.</i></div></div><p>Слушай ударение. “Вот” бьёт в начало: <b class="st1">İş</b>te. “На работе” бьёт в конец: iş<b class="st1">te</b>.</p></article>
-<article><div class="morph"><span lang="tr"><em class="k k-a">ya</em> çay <em class="k k-a">ya</em> kahve</span></div><h3>Ya, которых два</h3><div class="ex"><button class="say" data-say="Ya çay iç ya kahve." aria-label="Послушать: Ya çay iç ya kahve."><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><div><b class="tr" lang="tr"><span class="k k-a">Ya</span> çay iç <span class="k k-a">ya</span> kahve.</b><i>Пей или чай, или кофе.</i></div></div><p>Два ya подряд никого не ругают. Они предлагают выбрать.</p></article>
-<article><div class="morph"><span lang="tr">bir <em class="k k-s">şey</em></span><small>одна вещь, что-то</small></div><h3>Şey, который вещь</h3><div class="ex"><button class="say" data-say="Güzel bir şey aldım." aria-label="Послушать: Güzel bir şey aldım."><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><div><b class="tr" lang="tr">Güzel bir <span class="k k-s">şey</span> aldım.</b><i>Я тут купил кое-что красивое.</i></div></div><p>Паузы нет, рядом bir, her или hiçbir. Значит, это обычное слово “вещь”, и никто время не тянет.</p></article>
-<article><div class="morph"><span lang="tr">valla<em>hi</em></span></div><h3>Vallahi, старший брат</h3><div class="ex"><button class="say" data-say="Vallahi yemedim!" aria-label="Послушать: Vallahi yemedim!"><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><div><b class="tr" lang="tr"><span class="k k-v">Vallahi</span> yemedim!</b><i>Клянусь, я не ел!</i></div></div><p>Полная форма, в ней уже клятва. Valla говорят про погоду. Vallahi говорят, когда бёрек был последний.</p></article>
-</div>
-</div></section>
-
-<section class="dark" id="schet" data-nav="Счётчик для серии"><div class="wrap in">
-<div class="head"><h2>Положи телефон рядом с сериалом</h2><div class="t"><p>Это счётчик. Включи любую серию, выключи субтитры и нажимай на слово каждый раз, когда его слышишь.</p><p class="grey">Сюжет первые две минуты можно не понимать. Керем его тоже не понимает.</p></div></div>
-<div class="gap"><div class="cnt6" id="cnt" lang="tr"></div><div class="cr"><p id="cntT" aria-live="polite">Пока тихо. Включай серию.</p><button class="btn ghost" id="cntR">Обнулить <svg class="ic" aria-hidden="true"><use href="#i-turn"/></svg></button></div></div>
-<ol class="algo gap"><li>Возьми две минуты любой серии.</li><li>Без субтитров считай только эти шесть слов.</li><li>Включи субтитры и сравни: чего там не хватает.</li><li>Повтори одну фразу вслух. С той же обидой в голосе.</li></ol>
-</div></section>
-
-<section id="zadaniya" data-nav="10 заданий"><div class="wrap in">
-<div class="head"><h2>Десять вопросов к свидетелю</h2><div class="t"><p>Свидетель это ты. После каждого ответа написано, почему так.</p></div></div>
-<div class="tasks gap" id="tasks"></div>
-<div class="score"><div class="n"><span id="scN">0</span>/10</div><p id="scT" aria-live="polite"></p><button class="btn" id="scR" hidden>Пройти ещё раз <svg class="ic" aria-hidden="true"><use href="#i-turn"/></svg></button></div>
-</div></section>
-
-<section id="itog" data-nav="Шпаргалка и развязка"><div class="wrap in">
-<div class="head"><h2>Шпаргалка</h2><div class="t"><p>Сделай скриншот. Он понадобится на третьей минуте любой серии.</p></div></div>
-<div class="sheet gap">
-<div><span class="k k-y">yani</span><b>То есть. В общем. Ну такое</b><i lang="tr">Film nasıldı? Yani...</i></div>
-<div><span class="k k-i">işte</span><b>Вот. И всё тут</b><i lang="tr">İstemiyorum işte!</i></div>
-<div><span class="k k-h">hani</span><b>Помнишь? Ты же обещал. Ну и где?</b><i lang="tr">Hani gelecektin?</i></div>
-<div><span class="k k-a">ya</span><b>Же. Да ну. А если</b><i lang="tr">Söyledim ya!</i></div>
-<div><span class="k k-s">şey</span><b>Это самое. Как его</b><i lang="tr">Şey... bir şey soracaktım.</i></div>
-<div><span class="k k-v">valla</span><b>Честно. Правда</b><i lang="tr">Valla bilmiyorum.</i></div></div>
-<div class="fin gap" id="fin"><div class="fr"><svg viewBox="-10 -6 160 120" class="catbig" aria-hidden="true"><path d="M-10 98h160v16H-10z" fill="#8C4C33"/><g class="cat"><path class="tail" d="M96 88h26V56h10v42H96z" fill="#C86F2B"/><path d="M28 98V52h58l14 22v24z" fill="#DD8337"/><path d="M10 14l12 10h24l12-10v40L46 66H22L10 54z" fill="#DD8337"/><path d="M20 34h8v8h-8zM40 34h8v8h-8z" fill="#17130F"/><path d="M31 44h6v5h-6z" fill="#7A2F22"/><path d="M62 52h6v14h-6zM76 52h6v14h-6zM30 24h8v7h-8z" fill="#A9561C"/><g class="crumbs" fill="#F2C76B"><path d="M14 52h6v5h-6zM48 54h7v5h-7zM32 62h6v5h-6zM58 92h7v5h-7zM6 92h8v5H6z"/></g></g></svg><button class="curt" id="curt" aria-label="Открыть занавес и узнать, кто съел бёрек"><i></i><i></i><span>Кто съел бёрек?</span></button></div>
-<div class="tx dark"><h3 id="finH">Следствие зашло в тупик</h3><p id="finT">Керем сказал valla. Потом şey. Потом снова valla. Открой занавес, посмотрим.</p></div></div>
-</div></section>
-
-<section class="dark" id="alterna" data-nav="Учебник и живые турки"><div class="wrap in">
-<div class="two"><div class="st"><h2>Учебник понимаешь. Турков нет</h2>
-<p style="margin-top:22px">В учебнике один человек спрашивает. Второй дожидается и отвечает полным предложением. Оба сыты.</p>
-<p class="grey">В жизни второй отвечает раньше, с набитым ртом, и проглатывает половину букв. Шесть слов ты теперь слышишь. Вокруг них осталась вся остальная речь.</p></div>
-<div class="loud gap"><div class="tabs" id="lB" style="--c:4"><button aria-pressed="true">Учебник</button><button aria-pressed="false">Подруга</button><button aria-pressed="false">Мама</button><button aria-pressed="false">Нет бёрека</button></div>
+<section id="alterna" data-nav="Учебник и живые турки"><div class="wrap in">
+<div class="two"><div class="st"><h2>Учебник понимаешь. Турков нет</h2><p class="lead">Одна просьба, четыре громкости. Шесть слов ты уже слышишь. Осталось остальное.</p></div>
+<div class="loud gap dark"><div class="tabs" id="lB" style="--c:4"><button aria-pressed="true">Учебник</button><button aria-pressed="false">Подруга</button><button aria-pressed="false">Мама</button><button aria-pressed="false">Нет бёрека</button></div>
 <div class="lw"><p class="lt" id="lT" lang="tr">Bir dakika bekler misiniz? Geliyorum.</p><button class="say" id="lS" data-say="Bir dakika bekler misiniz? Geliyorum." aria-label="Послушать фразу"><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button></div>
-<div class="bars" id="bars" aria-hidden="true"></div><p class="lr" id="lR" aria-live="polite">Подождёте минуту? Я иду. Так говорит аудио к третьему уроку.</p></div></div>
+<div class="bars" id="bars" aria-hidden="true"></div><p class="lr" id="lR" aria-live="polite"></p></div></div>
 </div></section>
 
-<section id="vnutri" data-nav="Что внутри Alterna"><div class="wrap in">
-<div class="head"><h2>В Alterna эта речь разложена по уровням</h2><div class="t"><p>Меня зовут Тимур. Я собрал в Notion всё, на чём турецкий учится ухом, глазами и ртом. От A0 до C1.</p><p>Мультик для A1 стоит на полке A1. Сериал, где все кричат, ждёт выше. Тебе остаётся нажать.</p></div></div>
-<div class="film gap"><button class="vid" id="vid" aria-label="Включить ролик без звука: каталог мультфильмов по уровням"><img loading="lazy" src="media/v-cartoons.jpg" width="1000" height="476" alt="Каталог турецких мультфильмов с фильтром по уровням A1, A2, B1, B2"><span class="pl"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>Посмотреть, как это выглядит</span></button><p>Один из каталогов: мультфильмы. Выбираешь уровень, остаются те, что тебе по силам. 12 секунд, без звука.</p></div>
-<ol class="prg gap"><li><b data-n="1716">1716</b><h3>материалов по уровням</h3><p>Фильмы, мультики, подкасты, ютуб, книги, приложения. У каждого написано, зачем он и что с ним делать.</p></li><li><b data-n="131">131</b><h3>блок лексики</h3><p>По темам: еда, дом, работа, врач. Слова возвращаются карточками, пока не останутся.</p></li><li><b data-n="109">109</b><h3>интерактивных ресурсов</h3><p>Слова, тексты, диалоги, аудирование, игры. Нажимаешь и отвечаешь, а не читаешь про это.</p></li><li><b data-n="128">128</b><h3>гайдов по грамматике</h3><p>Объяснения на русском, в конце каждого гайда тест.</p></li><li><b data-n="36">36</b><h3>гайдов по работе</h3><p>Для тех, кому турецкий нужен не только на диване.</p></li><li><b data-n="32">32</b><h3>блока по экзаменам</h3><p>От A1 до C1. Если однажды понадобится бумага.</p></li></ol>
-<div class="gal gap">
-<figure class="br"><img loading="lazy" decoding="async" src="media/n-resources.webp" width="1100" height="561" alt="Подборка ресурсов в Alterna: мультфильмы, ютуб, приложения, фильмы, подкасты, книги"><figcaption>Подборка ресурсов: мультфильмы, ютуб, фильмы, подкасты, книги</figcaption></figure>
-<figure class="br"><img loading="lazy" decoding="async" src="media/n-themes.webp" width="1000" height="559" alt="Лексика по темам в Alterna"><figcaption>Лексика по темам: внешность, характер, деньги, время, влюблённость</figcaption></figure>
-</div>
-</div></section>
-
-<section class="dark" id="uroven" data-nav="С какой серии начать"><div class="wrap in">
-<div class="head"><h2>Не начинай с первой серии, если ты уже на пятой</h2><div class="t"><p>Бывает так. Для начинающих уже скучно, для продвинутых ещё непонятно. И человек в третий раз учит алфавит.</p><p class="grey">Выбери, что про тебя.</p></div></div>
-<div class="lvl gap"><div class="lo" id="lo"><button aria-pressed="false">Знаю merhaba и слово бёрек</button><button aria-pressed="false">Могу заказать чай и сказать, откуда я</button><button aria-pressed="true">Учебник понимаю, людей не всегда</button><button aria-pressed="false">Смотрю сериал с турецкими субтитрами</button><button aria-pressed="false">Разговариваю, но хочу свободнее</button></div>
-<div class="lv2"><div class="stairs" id="sl" role="img" aria-label="Уровни от A0 до C1"><i>A0</i><i>A1</i><i>A2</i><i>B1</i><i>B2</i><i>C1</i></div><div class="lx"><h3 id="lH"></h3><p id="lP"></p></div></div></div>
-<p class="gap" style="font-size:20px;max-width:64ch">Точнее скажет тест внутри. Проходишь его первым делом, видишь свой уровень и получаешь план: какую грамматику, лексику и навыки подтянуть сначала. Алфавит останется в прошлом.</p>
+<section class="dark" id="uroven" data-nav="Alterna: нажми на свой уровень"><div class="wrap in">
+<div class="head"><h2>В Alterna живая речь стоит по уровням</h2><p class="lead">Нажми на свою ступеньку.</p></div>
+<div class="lvl gap"><div class="stairs" id="sl"><button>A0</button><button>A1</button><button>A2</button><button>B1</button><button>B2</button><button>C1</button></div>
+<div class="lx" aria-live="polite"><h3 id="lH"></h3><p id="lP"></p></div></div>
+<button class="vid" id="vid" aria-label="Включить ролик без звука: каталог мультфильмов по уровням"><img loading="lazy" src="media/v-cartoons.jpg" width="1000" height="476" alt="Каталог турецких мультфильмов с фильтром по уровням A1, A2, B1, B2"><span class="pl"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>Заглянуть внутрь</span></button>
+<ul class="n3"><li><b data-n="1716">1716</b><span>материалов по уровням</span></li><li><b data-n="131">131</b><span>блок лексики</span></li><li><b data-n="128">128</b><span>гайдов по грамматике</span></li></ul>
 </div></section>
 
 <section id="timur" data-nav="Кто это собрал"><div class="wrap in">
 <div class="two"><figure class="me"><img loading="lazy" src="media/timur-laptop-show.webp" width="900" height="1200" alt="Тимур держит ноутбук с открытой платформой Alterna"></figure>
-<div class="st gap"><h2>Я не преподаватель. Я тот, кто это прошёл</h2>
-<p style="margin-top:22px">Я из Казахстана, учусь в Анталье. Турецкий выучил сам, с нуля до C1. Систему собирал сотни часов, пока шёл по этим же уровням.</p>
-<p>Поэтому объясняю по-русски и просто, как конструктор: корень плюс детали.</p>
-<figure class="br" style="margin-top:24px"><img loading="lazy" src="media/cert.webp" width="1400" height="971" alt="Сертификат C1 по турецкому языку, университет Акдениз, Анталья"><figcaption>Сертификат C1 университета Акдениз. Про бёрек там не спрашивали.</figcaption></figure></div></div>
-<h3 class="gap">Пишут те, кто уже внутри</h3>
-<div class="rvs"><figure><img loading="lazy" src="media/r71.webp" width="549" height="228" alt="Отзыв: самое крутое, интерактивные тренажёры с озвучкой. По одному из них подготовилась к встрече, там действительно были такие вопросы, и я смогла на них ответить"></figure><figure><img loading="lazy" src="media/r72.webp" width="540" height="146" alt="Отзыв: платформа очень понравилась, всё продумано и структурировано, сразу есть всё необходимое для моего уровня"></figure></div>
+<div class="st gap"><h2>Я Тимур. Прошёл этот путь сам</h2><p class="lead">Из Казахстана, учусь в Анталье. Турецкий с нуля до C1.</p>
+<figure class="br"><img loading="lazy" src="media/cert.webp" width="1400" height="971" alt="Сертификат C1 по турецкому языку, университет Акдениз, Анталья"><figcaption>Сертификат C1. Про бёрек там не спрашивали.</figcaption></figure></div></div>
+<div class="rvs gap"><figure><img loading="lazy" src="media/r71.webp" width="549" height="228" alt="Отзыв: самое крутое, интерактивные тренажёры с озвучкой. По одному из них подготовилась к встрече, там действительно были такие вопросы, и я смогла на них ответить"></figure><figure><img loading="lazy" src="media/r72.webp" width="540" height="146" alt="Отзыв: платформа очень понравилась, всё продумано и структурировано, сразу есть всё необходимое для моего уровня"></figure></div>
 </div></section>
 
 <section class="dark" id="cena" data-nav="Цена"><div class="wrap in">
-<div class="head"><h2>Платишь один раз. Смотришь сколько хочешь</h2><div class="t"><p>Подписки нет. Через месяц ничего не спишется, даже если весь месяц ты смотришь сериал и считаешь yani.</p></div></div>
-<div class="tic gap"><div class="tl"><h3>Что в билете</h3><ul><li><svg class="ic" aria-hidden="true"><use href="#i-ok"/></svg>Тест на уровень и план после него</li><li><svg class="ic" aria-hidden="true"><use href="#i-ok"/></svg>Платформа A0, A1, A2</li><li><svg class="ic" aria-hidden="true"><use href="#i-ok"/></svg>Платформа B1, B2, C1</li><li><svg class="ic" aria-hidden="true"><use href="#i-ok"/></svg>Карточки, трекер и подборка ИИ-инструментов для практики</li><li><svg class="ic" aria-hidden="true"><use href="#i-ok"/></svg>Новые материалы, бесплатно</li></ul></div>
-<div class="tp"><p>Доступ навсегда, все уровни</p><div class="sum">$29.90</div><a class="btn" href="https://app.lava.top/products/2cdbb9f8-e65b-443e-8d2c-4fea4c121e41" target="_blank" rel="noopener">Открыть Alterna <svg class="ic" aria-hidden="true"><use href="#i-go"/></svg></a><a class="btn ghost" href="https://wa.me/message/RCHLEOGGLZ5OC1" target="_blank" rel="noopener">Купить через WhatsApp <svg class="ic" aria-hidden="true"><use href="#i-talk"/></svg></a><p class="grey">Сервис оплаты добавляет свою комиссию, полную сумму видно до оплаты. Если карта из Казахстана не проходит, напиши мне в WhatsApp, помогу купить там.</p></div></div>
-<h3 class="gap">Вопросы из зала</h3>
-<div class="acc"><details open><summary><h3>Через сколько я пойму сериал?</h3><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Если заниматься каждый день понемногу, ориентир такой: 4-6 месяцев до сериала с турецкими субтитрами. С турецкими, а не с русскими. За тридцать дней никто не заговорит, это я обещаю.</p></details>
-<details><summary><h3>После сорока память уже не та</h3><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Нермин-ханым помнит, кто в 2009 году не вернул ей форму для выпечки. Память на месте. Новому слову нужно просто прийти к тебе несколько раз, для этого внутри карточки с повторением. Хватает 5-10 минут в день.</p></details>
-<details><summary><h3>На ютубе всё есть бесплатно</h3><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Есть. Лежит рядом с ремонтом и рыбалкой. Я ютуб оттуда не забирал, я его разобрал: что для какого уровня, зачем смотреть и что делать после.</p></details>
-<details><summary><h3>Почему так недорого?</h3><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Потому что это не уроки с учителем. Никто не звонит тебе по вторникам и не проверяет домашнее задание. Это система, по которой идёшь сам. Если нужен человек рядом, честнее взять преподавателя.</p></details></div>
+<h2>Один билет. Все серии</h2>
+<div class="tic gap"><div class="tl"><ul><li><svg class="ic" aria-hidden="true"><use href="#i-ok"/></svg>Тест на уровень и план</li><li><svg class="ic" aria-hidden="true"><use href="#i-ok"/></svg>Все уровни, A0⁠–⁠C1</li><li><svg class="ic" aria-hidden="true"><use href="#i-ok"/></svg>Карточки и трекер</li><li><svg class="ic" aria-hidden="true"><use href="#i-ok"/></svg>Новые материалы бесплатно</li></ul></div>
+<div class="tp"><p>Один раз, доступ навсегда</p><div class="sum">$29.90</div><a class="btn" href="https://app.lava.top/products/2cdbb9f8-e65b-443e-8d2c-4fea4c121e41" target="_blank" rel="noopener">Открыть Alterna <svg class="ic" aria-hidden="true"><use href="#i-go"/></svg></a><a class="btn ghost" href="https://wa.me/message/RCHLEOGGLZ5OC1" target="_blank" rel="noopener">Купить через WhatsApp <svg class="ic" aria-hidden="true"><use href="#i-talk"/></svg></a><p class="grey">Плюс комиссия сервиса оплаты, сумму видно заранее.</p></div></div>
+<div class="acc"><details><summary><h3>Через сколько я пойму сериал?</h3><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Ориентир 4-6 месяцев до сериала с турецкими субтитрами, если заниматься каждый день понемногу.</p></details>
+<details><summary><h3>После сорока память уже не та</h3><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Новому слову нужно прийти к тебе несколько раз. Для этого внутри карточки, хватает 5-10 минут в день.</p></details>
+<details><summary><h3>На ютубе всё бесплатно</h3><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Да, рядом с ремонтом и рыбалкой. Я его разобрал: что смотреть на твоём уровне и что делать после.</p></details></div>
 </div></section>
 
-<section class="last" id="final"><div class="wrap in">
-<h2>В следующей серии пропадёт баклава</h2>
-<p>Все опять соберутся на кухне. Керем скажет <span lang="tr"><span class="k k-v">valla</span></span>. Внизу напишут: “Я не ел”. И ты уже знаешь, чему верить.</p>
-<div class="cta"><a class="btn" href="https://app.lava.top/products/2cdbb9f8-e65b-443e-8d2c-4fea4c121e41" target="_blank" rel="noopener">Открыть Alterna за $29.90 <svg class="ic" aria-hidden="true"><use href="#i-go"/></svg></a><a class="btn ghost" href="https://wa.me/message/RCHLEOGGLZ5OC1" target="_blank" rel="noopener">WhatsApp <svg class="ic" aria-hidden="true"><use href="#i-talk"/></svg></a></div>
-</div></section>
+<section class="last" id="final"><div class="wrap in"><div class="two"><div class="st"><h2>В следующей серии пропадёт баклава</h2>
+<div class="cta"><a class="btn" href="https://app.lava.top/products/2cdbb9f8-e65b-443e-8d2c-4fea4c121e41" target="_blank" rel="noopener">Открыть Alterna за $29.90 <svg class="ic" aria-hidden="true"><use href="#i-go"/></svg></a></div></div>
+<div class="gap"><svg viewBox="-10 -6 160 120" class="catbig" aria-hidden="true"><path d="M-10 98h160v16H-10z" fill="#8C4C33"/><g class="cat"><path class="tail" d="M96 88h26V56h10v42H96z" fill="#C86F2B"/><path d="M28 98V52h58l14 22v24z" fill="#DD8337"/><path d="M10 14l12 10h24l12-10v40L46 66H22L10 54z" fill="#DD8337"/><path d="M20 34h8v8h-8zM40 34h8v8h-8z" fill="#17130F"/><path d="M31 44h6v5h-6z" fill="#7A2F22"/><path d="M62 52h6v14h-6zM76 52h6v14h-6zM30 24h8v7h-8z" fill="#A9561C"/><g class="crumbs" fill="#F2C76B"><path d="M14 52h6v5h-6zM48 54h7v5h-7zM32 62h6v5h-6zM58 92h7v5h-7zM6 92h8v5H6z"/></g></g></svg></div></div></div></section>
 </main>
 <footer><div class="wrap in"><span>Alterna, Тимур Ахметов. Сериал про бёрек придуман для этой страницы.</span><a href="#start">Наверх</a></div></footer>
 
 <script>(function(){
 var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
-var RM=matchMedia('(prefers-reduced-motion:reduce)').matches,G=null,AV={"k": "<svg class=\"av\" viewBox=\"30 10 180 190\" aria-hidden=\"true\"><path d=\"M30 10h180v190H30z\" fill=\"#1F5652\"/><g class=\"ch c-k\"><path d=\"M6 330V250l58-34h112l58 34v80z\" fill=\"#EFE7D6\"/><path d=\"M92 214l28 34 28-34-8-10H100z\" fill=\"#D8CBB0\"/><path d=\"M98 172h44v42l-22 24-22-24z\" fill=\"#C98E68\"/>\n<path d=\"M60 98h12v30H60zM168 98h12v30h-12z\" fill=\"#C98E68\"/><path d=\"M70 66h100v88l-24 34H94l-24-34z\" fill=\"#E3AE87\"/><path d=\"M62 98V50l20-20h80l18 20v48h-10V72H72v26z\" fill=\"#1F1715\"/>\n<g class=\"eyes\"><path d=\"M86 104h26v14H86zM128 104h26v14h-26z\" fill=\"#fff\"/><g class=\"pup\"><path d=\"M94 104h11v14H94zM136 104h11v14h-11z\" fill=\"#1A1512\"/></g></g>\n<path class=\"bl\" d=\"M82 90h32v7H82z\" fill=\"#1F1715\"/><path class=\"br\" d=\"M126 90h32v7h-32z\" fill=\"#1F1715\"/>\n<path d=\"M118 112l-9 26h16\" fill=\"none\" stroke=\"#C98E68\" stroke-width=\"4\"/><path d=\"M92 146h56l-7 12H99z\" fill=\"#1F1715\"/>\n<path class=\"mo m-line\" d=\"M104 166h32\" stroke=\"#8F3B33\" stroke-width=\"5\" fill=\"none\"/><path class=\"mo m-open\" d=\"M104 162h32v14h-32z\" fill=\"#4A1512\"/><path class=\"mo m-wide\" d=\"M98 161h44l-6 22h-32z\" fill=\"#4A1512\"/><path class=\"mo m-skew\" d=\"M102 170l16-3 20-6\" stroke=\"#8F3B33\" stroke-width=\"5\" fill=\"none\"/><path class=\"mo m-smile\" d=\"M100 162l10 8h20l10-8\" stroke=\"#8F3B33\" stroke-width=\"5\" fill=\"none\"/>\n<g class=\"crumbs\" fill=\"#C98A2E\"><path d=\"M70 262h8v6h-8zM92 284h6v6h-6zM150 270h9v6h-9zM170 292h6v6h-6zM84 304h7v6h-7zM128 298h8v6h-8z\"/></g>\n<g class=\"hand\"><path d=\"M172 330l12-62h38l10 62z\" fill=\"#D8CBB0\"/><path d=\"M184 270v-34h8v-20h8v18h4v-22h8v22h4v-16h8v52z\" fill=\"#E3AE87\"/></g></g></svg>", "e": "<svg class=\"av\" viewBox=\"30 10 180 190\" aria-hidden=\"true\"><path d=\"M30 10h180v190H30z\" fill=\"#1F5652\"/><g class=\"ch c-e\"><path d=\"M52 252V70l26-36h84l26 36v182z\" fill=\"#4A231C\"/><path d=\"M14 330V254l56-34h100l56 34v76z\" fill=\"#B4313F\"/><path d=\"M98 172h44v40l-22 22-22-22z\" fill=\"#C98E68\"/>\n<path d=\"M72 64h96v88l-24 32H96l-24-32z\" fill=\"#EDBE9B\"/><path d=\"M66 112V56l22-16h64l22 16v56h-8l-6-36-56-12-30 20-2 28z\" fill=\"#4A231C\"/><g class=\"eyes\"><path d=\"M86 104h26v14H86zM128 104h26v14h-26z\" fill=\"#fff\"/><g class=\"pup\"><path d=\"M94 104h11v14H94zM136 104h11v14h-11z\" fill=\"#1A1512\"/></g></g>\n<path class=\"bl\" d=\"M82 90h32v7H82z\" fill=\"#1F1715\"/><path class=\"br\" d=\"M126 90h32v7h-32z\" fill=\"#1F1715\"/>\n<path d=\"M118 112l-9 26h16\" fill=\"none\" stroke=\"#D29C78\" stroke-width=\"4\"/>\n<path class=\"mo m-line\" d=\"M104 166h32\" stroke=\"#A82436\" stroke-width=\"5\" fill=\"none\"/><path class=\"mo m-open\" d=\"M104 162h32v14h-32z\" fill=\"#4A1512\"/><path class=\"mo m-wide\" d=\"M98 161h44l-6 22h-32z\" fill=\"#4A1512\"/><path class=\"mo m-skew\" d=\"M102 170l16-3 20-6\" stroke=\"#A82436\" stroke-width=\"5\" fill=\"none\"/><path class=\"mo m-smile\" d=\"M100 162l10 8h20l10-8\" stroke=\"#A82436\" stroke-width=\"5\" fill=\"none\"/>\n<path d=\"M64 140h8v14h-8zM168 140h8v14h-8z\" fill=\"#E7B93C\"/></g></svg>", "n": "<svg class=\"av\" viewBox=\"30 10 180 190\" aria-hidden=\"true\"><path d=\"M30 10h180v190H30z\" fill=\"#1F5652\"/><g class=\"ch c-n\"><path d=\"M94 14h52v30H94z\" fill=\"#A9A6A6\"/><path d=\"M58 150V62l24-26h76l24 26v88z\" fill=\"#B9B6B5\"/><path d=\"M10 330V256l58-36h104l58 36v74z\" fill=\"#5E4A86\"/><path d=\"M98 172h44v40l-22 20-22-20z\" fill=\"#C98E68\"/>\n<path d=\"M72 64h96v90l-24 32H96l-24-32z\" fill=\"#E6B693\"/><path d=\"M68 96V58l20-16h64l20 16v38l-18-22H86z\" fill=\"#B9B6B5\"/><g class=\"eyes\"><path d=\"M86 104h26v14H86zM128 104h26v14h-26z\" fill=\"#fff\"/><g class=\"pup\"><path d=\"M94 104h11v14H94zM136 104h11v14h-11z\" fill=\"#1A1512\"/></g></g>\n<path class=\"bl\" d=\"M82 90h32v7H82z\" fill=\"#1F1715\"/><path class=\"br\" d=\"M126 90h32v7h-32z\" fill=\"#1F1715\"/>\n<path d=\"M118 112l-9 26h16\" fill=\"none\" stroke=\"#CB9470\" stroke-width=\"4\"/>\n<path class=\"mo m-line\" d=\"M104 166h32\" stroke=\"#93324A\" stroke-width=\"5\" fill=\"none\"/><path class=\"mo m-open\" d=\"M104 162h32v14h-32z\" fill=\"#4A1512\"/><path class=\"mo m-wide\" d=\"M98 161h44l-6 22h-32z\" fill=\"#4A1512\"/><path class=\"mo m-skew\" d=\"M102 170l16-3 20-6\" stroke=\"#93324A\" stroke-width=\"5\" fill=\"none\"/><path class=\"mo m-smile\" d=\"M100 162l10 8h20l10-8\" stroke=\"#93324A\" stroke-width=\"5\" fill=\"none\"/>\n<path d=\"M80 99h36v24H80zM124 99h36v24h-36zM116 106h8\" fill=\"none\" stroke=\"#2A2730\" stroke-width=\"4\"/><g fill=\"#F3EEE4\"><path d=\"M90 214h9v9h-9zM103 222h9v9h-9zM116 226h9v9h-9zM129 222h9v9h-9zM142 214h9v9h-9z\"/></g></g></svg>"};
+var RM=matchMedia('(prefers-reduced-motion:reduce)').matches,G=null;
 var W=['yani','işte','hani','ya','şey','valla'],C=['y','i','h','a','s','v'];
 var IC=function(n){return '<svg class="ic" aria-hidden="true"><use href="#i-'+n+'"/></svg>'};
 var RX=/\[([yihasv]):([^\]]+)\]/g,ch=function(s){return s.replace(RX,'<span class="k k-$1">$2</span>')},pl=function(s){return s.replace(RX,'$2')};
@@ -433,92 +342,39 @@ function hero(i){if(i===hi)return;hi=i;var d=D[i];tv.dataset.sp=d[0];tv.dataset.
 function clipW(){return $('.clip',trk).getBoundingClientRect().width}
 function place(x){var w=clipW(),n=Math.floor((trk.parentNode.clientWidth/2-x)/w);hero(((n%6)+6)%6)}
 /* один ответ, семь смыслов */
-var S=[['Yemedim.','Я не ел. Просто факт, как в учебнике.','calm','','без слов'],
-['[v:Valla] yemedim.','Честное слово, не ел. Клянётся. Значит, уже подозревают.','swear','v'],
-['[s:Şey]... yemedim.','Ну... это... не ел. Тянет время, придумывает.','stall','s'],
-['Yemedim [i:işte]!','Не ел, и всё тут. Разговор закрыт. Так думает Керем.','shut','i'],
-['Yemedim [a:ya]!','Да не ел я! Громкость растёт, крошки сыплются.','angry','a'],
-['[y:Yani]... yemedim.','Ну, в общем-то... не ел. Между “ел” и “не ел” появилось место для переговоров.','meh','y'],
-['[h:Hani] yemedim [a:ya]...','Помнишь, я тогда не поел... Начал издалека. Сейчас будет история.','tale','h']],si=-1,st=$('#stick');
+var S=[['Yemedim.','Просто факт','calm','','без слов'],
+['[v:Valla] yemedim.','Честное слово!','swear','v'],
+['[s:Şey]... yemedim.','Ну... это...','stall','s'],
+['Yemedim [i:işte]!','И всё тут!','shut','i'],
+['Yemedim [a:ya]!','Да не ел я!','angry','a'],
+['[y:Yani]... yemedim.','Ну, в общем-то...','meh','y'],
+['[h:Hani] yemedim [a:ya]...','Помнишь, я тогда...','tale','h']],si=-1,st=$('#stick');
 $('#seven').innerHTML=S.map(function(s){return '<button aria-pressed="false" class="'+(s[3]?'k-'+s[3]:'')+'"'+(s[3]?' lang="tr"':'')+'>'+(s[4]||W[C.indexOf(s[3])])+'</button>'}).join('');
 function stage(i){if(i===si)return;si=i;var s=S[i];st.dataset.mood=s[2];$('#sT').innerHTML=ch(s[0]);$('#sR').textContent=s[1];$('#sS').dataset.say=pl(s[0]);press($('#seven'),$$('#seven button')[i]);popK($('#sT'));
 if(G&&!RM)G.fromTo('#stick .c-k',{y:10},{y:0,duration:.4,ease:'back.out(3)',overwrite:true,clearProps:'transform'})}
 $$('#seven button').forEach(function(b,i){b.onclick=function(){if(G&&!RM){var L=$('#long'),r=L.getBoundingClientRect(),h=r.height-st.offsetHeight;scrollTo({top:scrollY+r.top-st.offsetTop-70+h*(i+.5)/7,behavior:'smooth'})}else stage(i)}});
 stage(0);
-/* сцена с субтитрами и без */
-var talk=$('#talk');
-$('#dls').innerHTML=D.map(function(d){return '<div class="dl">'+AV[d[0]]+'<div><b class="tr" lang="tr">'+ch(d[1])+'</b><i></i></div>'+sayB(pl(d[1]))+'</div>'}).join('');
-function dlg(live){talk.classList.toggle('cut',!live);press($('.tabs',talk),$$('.tabs button',talk)[live?1:0]);$$('.dl i',talk).forEach(function(e,i){e.textContent=live?D[i][3]:D[i][2]});
-$('#verd').textContent=live?'Шесть слов вернулись. Мать злится, Элиф припоминает, Керем тянет время и клянётся. Теперь видно, кого допрашивать.':'Шесть вежливых людей обсуждают выпечку. Никто не виноват.';if(live)popK(talk)}
-$$('.tabs button',talk).forEach(function(b,i){b.onclick=function(){talk.dataset.u=1;dlg(i)}});dlg(1);
-/* шесть слов */
-var P=[
-{r:'яни',j:'Объясняет то, что уже сказано. Или делает вид, что объясняет.',p:[1,1,1],m:[['Vejetaryenim, [y:yani] et yemiyorum.','Я вегетарианец, то есть мясо не ем.','Уточнить: то есть'],['[y:Yani] gelmiyorsun?','Значит, ты не придёшь?','Сделать вывод: значит, в общем'],['Film nasıldı? [y:Yani]...','Как фильм? Ну... так себе.','Уйти от ответа: ну такое']]},
-{r:'иште',j:'Показывает пальцем. Когда показывать нечего, хлопает дверью.',p:[1,1,1],m:[['[i:İşte] evimiz.','Вот наш дом.','Показать: вот'],['Hayat böyle [i:işte].','Вот такая она, жизнь.','Подвести итог: вот так'],['İstemiyorum [i:işte]!','Не хочу, и всё!','Закрыть тему: и всё тут']]},
-{r:'хани',j:'Напоминает. Особенно то, что ты надеялся забыть.',p:[1,0,0],m:[['[h:Hani] köşede bir kafe vardı [a:ya], kapanmış.','Помнишь, на углу было кафе? Закрылось, оказывается.','Освежить память: помнишь'],['[h:Hani] gelecektin?','Ты же собирался прийти.','Упрекнуть: ты же обещал'],['[h:Hani] hediyem?','Ну и где мой подарок?','Потребовать обещанное: ну и где']]},
-{r:'я',j:'Прибавляет громкость. Любой фразе, даже про погоду.',p:[1,0,1],m:[['Söyledim [a:ya]!','Я же сказал!','Нажать: же'],['[a:Ya] bırak!','Да брось ты!','Отмахнуться: да ну'],['[a:Ya] gelmezse?','А если он не придёт?','Испугаться заранее: а если']]},
-{r:'шей',j:'Держит место, пока ты ищешь слово. Иногда слово не находится никогда.',p:[1,1,1],m:[['[s:Şey]... bir [s:şey] soracaktım.','Ну... я хотел кое-что спросить.','Начать, когда неловко: э-э'],['Bugün [s:şey] var... toplantı.','Сегодня у нас это... собрание.','Вспомнить слово: это самое'],['[s:Şeyi] uzatır mısın?','Передашь вон ту... как её?','Заменить предмет: штука, как её']]},
-{r:'валла',j:'Просит поверить. Чем чаще просит, тем меньше веришь.',p:[1,0,1],m:[['[v:Valla] bilmiyorum.','Честно, не знаю.','Заверить: честно'],['[v:Valla] çok güzel olmuş.','Слушай, правда очень красиво вышло.','Похвалить от души: правда'],['[v:Valla] mı?','Серьёзно?','Удивиться: да ладно']]}];
-var wt=$('#wt'),wp=$('#wp');
-wt.innerHTML=W.map(function(w,i){return '<button class="k-'+C[i]+'" aria-pressed="false">'+w+'</button>'}).join('');
-function word(i){var p=P[i];press(wt,$$('button',wt)[i]);wp.className='wp k-'+C[i];
-wp.innerHTML='<div class="l"><div class="wd"><b lang="tr">'+W[i]+'</b>'+sayB(W[i])+'</div><p class="job">'+p.j+'</p><div><p style="margin-bottom:8px">Читается “'+p.r+'”. Где стоит чаще всего:</p><div class="pos">'+['в начале','в середине','в конце'].map(function(t,k){return '<span class="'+(p.p[k]?'on':'')+'">'+t+'</span>'}).join('')+'</div></div></div><div class="r">'+p.m.map(function(m){return '<div><h3>'+m[2]+'</h3><div class="ex">'+sayB(pl(m[0]))+'<div><b class="tr" lang="tr">'+ch(m[0])+'</b><i>'+m[1]+'</i></div></div></div>'}).join('')+'</div>';
-if(G&&!RM){G.from($('.wd b',wp),{yPercent:24,rotation:-5,duration:.55,ease:'back.out(2)'});G.from($$('.r>div',wp),{x:34,duration:.5,stagger:.08,ease:'power3.out',clearProps:'transform'});G.from($$('.pos .on',wp),{scaleY:0,duration:.4,stagger:.08,ease:'back.out(2)'});popK($('.r',wp));if(window.ScrollTrigger)ScrollTrigger.refresh()}}
-$$('button',wt).forEach(function(b,i){b.onclick=function(){word(i)}});word(0);
-/* одно имя, слово слева или справа */
-var M=[['i','İşte','Kerem.','Вот Керем.','işte.','Ну, Керем. Что с него взять.'],['a','Ya','Kerem!','Ну Керем!','ya...','Ох, Керем...'],['y','Yani','Kerem?','То есть Керем? Это он?','yani.','В общем, Керем.'],['s','Şey...','Kerem...','Э-э... Керем... Можно тебя?','şey...','Керем, он... как бы это сказать.']];
-$('#mv').innerHTML=M.map(function(m){return '<button data-r="0"><span class="nm" lang="tr"></span><span class="mean"></span><span class="go">'+IC('turn')+'Переставить</span></button>'}).join('');
-function mv(b,m,r){b.dataset.r=r;$('.nm',b).innerHTML=r?'<span class="nn">Kerem</span><span class="k k-'+m[0]+'">'+m[4]+'</span>':'<span class="k k-'+m[0]+'">'+m[1]+'</span><span class="nn">'+m[2]+'</span>';$('.mean',b).textContent=r?m[5]:m[3]}
-$$('#mv button').forEach(function(b,i){var m=M[i];mv(b,m,0);b.onclick=function(){var r=b.dataset.r==='1'?0:1,a=$('.k',b).getBoundingClientRect().left,n=$('.nn',b).getBoundingClientRect().left;mv(b,m,r);if(G&&!RM){var k=$('.k',b),q=$('.nn',b);G.from(k,{x:a-k.getBoundingClientRect().left,y:-26,duration:.55,ease:'power3.inOut'});G.from(q,{x:n-q.getBoundingClientRect().left,duration:.55,ease:'power3.inOut'})}}});
-/* ошибки */
-var F=[['Ищут туалет через hani','Hani tuvalet?','Hani спрашивает про обещанное. Туалет тебе никто не обещал. Где что находится, спрашивает nerede.','Tuvalet nerede?','Где туалет?'],
-['Думают, что ya это “я”','Ya Anna.','Турок слышит: “Ну Анна!” И смотрит, что Анна натворила. “Я” по-турецки ben.','Ben Anna.','Я Анна.'],
-['Говорят valla начальнику','Valla bilmiyorum.','На кухне можно. В банке и на работе звучит так, будто ты всё ещё на кухне.','Maalesef bilmiyorum.','К сожалению, не знаю.'],
-['Зовут официанта через ya','Ya, bakar mısınız?','Вежливое mısınız не спасает, ya уже обиделось. С незнакомыми начинай с pardon.','Pardon, bakar mısınız?','Простите, можно вас?'],
-['Пишут şey слитно','Herşey güzel.','Şey всегда отдельно: bir şey, her şey, hiçbir şey. Турки сами тут ошибаются, но нам не простят.','Her şey güzel.','Всё хорошо.'],
-['Ставят yani в каждую паузу','Yani ben yani gelemem yani.','Одного на фразу хватает. С тремя ты похож на Керема в первые минуты допроса.','Yani gelemem.','В общем, я не смогу прийти.']];
-$('#flips').innerHTML=F.map(function(f){return '<div class="fl"><div class="inn"><div class="face"><h3>'+f[0]+'</h3><p class="bad" lang="tr"><s>'+f[1]+'</s></p><button class="turn">'+IC('turn')+'Как надо</button></div><div class="face bk" inert><div class="g"><span lang="tr">'+f[3]+'</span>'+sayB(f[3])+'</div><p class="grey">'+f[4]+'</p><p>'+f[2]+'</p><button class="turn">'+IC('turn')+'Обратно</button></div></div></div>'}).join('');
-$$('.fl').forEach(function(f){var s=$$('.face',f);$$('.turn',f).forEach(function(b,k){b.onclick=function(){f.classList.toggle('on',!k);s[0].inert=!k;s[1].inert=!!k;$('.turn',s[k?0:1]).focus({preventScroll:true})}})});
-/* счётчик для серии */
-var N;try{N=JSON.parse(localStorage.getItem('dizi6'))}catch(e){}if(!Array.isArray(N)||N.length!==6)N=[0,0,0,0,0,0];
-$('#cnt').innerHTML=W.map(function(w,i){return '<button class="k-'+C[i]+'" aria-label="Услышал '+w+'"><span>'+w+'</span><b></b></button>'}).join('');
-function cnt(j){$$('#cnt b').forEach(function(b,i){b.textContent=N[i]});var sum=N.reduce(function(a,b){return a+b},0),mx=N.indexOf(Math.max.apply(0,N));
-$('#cntT').textContent=!sum?'Пока тихо. Включай серию.':sum<5?'Всего: '+sum+'. Разогреваются.':'Всего: '+sum+'. Чаще всех '+W[mx]+'. '+['Кто-то много объясняет.','Кто-то закрыл тему. Несколько раз.','Кому-то что-то обещали.','Там кричат.','Там что-то скрывают.','Там кого-то подозревают.'][mx];
-try{localStorage.setItem('dizi6',JSON.stringify(N))}catch(e){}if(j>=0&&G&&!RM)G.fromTo($$('#cnt b')[j],{yPercent:-45,scale:1.35},{yPercent:0,scale:1,duration:.4,ease:'back.out(2.4)',overwrite:true})}
-$$('#cnt button').forEach(function(b,i){b.onclick=function(){N[i]++;cnt(i)}});$('#cntR').onclick=function(){N=[0,0,0,0,0,0];cnt()};cnt();
-/* задания */
-var TK=[
-{t:'pick',h:'Керем тянет время. С чего он начнёт?',o:['Valla...','Şey...','İşte...'],tr:1,r:1,c:'s',w:'Şey держит место, пока Керем придумывает. Valla он скажет, когда придумает.'},
-{t:'pick',h:'Вставь слово: честно, не знаю',s:'{} bilmiyorum.',o:['Valla','Hani','İşte'],tr:1,r:0,c:'v',w:'Valla просит поверить. Hani тут напоминало бы об обещании, а не знать никто не обещал.'},
-{t:'type',h:'Впиши слово “то есть”',s:'Vejetaryenim, {} et yemiyorum.',a:['yani'],g:'yani',c:'y',ru:'Я вегетарианец, то есть мясо не ем.',w:'Yani объясняет сказанное другими словами. Для тех, кто спросит про курицу.'},
-{t:'pick',h:'Тебе обещали подарок. Подарка нет',s:'{} hediyem?',o:['İşte','Valla','Hani'],tr:1,r:2,c:'h',w:'Hani hediyem: ну и где мой подарок? İşte hediyem было бы “вот мой подарок”, и вопроса бы не возникло.'},
-{t:'build',h:'Собери: помнишь, на углу было кафе?',a:['Hani','köşede','bir','kafe','vardı','ya'],b:['kafe','ya','yani','köşede','Hani','vardı','bir'],c:'h',w:'Hani открывает воспоминание, ya его закрывает. Любимая пара. Карточка yani была лишняя.'},
-{t:'tap',h:'Анна знакомится. Нажми на ошибку',ws:['Ya','Anna,','memnun','oldum.'],r:0,c:'a',w:'Вышло “Ну Анна, приятно познакомиться”. Надо Ben Anna. Ya это не “я”.'},
-{t:'sort',h:'Где işte показывает, а где он на работе?',ws:[['İşte anahtar.','A'],['Bugün işte değilim.','B'],['Bu kadar işte.','A'],['Babam hâlâ işte.','B'],['İşte otobüs!','A'],['Dün işteydim.','B']],bn:['Вот','На работе'],c:'i',w:'Вот ключ. Вот и всё. Вот автобус. А сегодня не на работе, папа ещё на работе, вчера был на работе: там iş плюс te.'},
-{t:'pick',h:'Нермин-ханым вздыхает. Что она сказала?',s:'Kerem ya...',o:['Или Керем','Ох, Керем','Я Керем'],r:1,c:'a',w:'Ya после имени это вздох. “Или” бывает, когда ya стоит дважды или рядом с da.'},
-{t:'type',h:'Впиши слово: всё хорошо',s:'Her {} güzel.',a:['şey','sey'],g:'şey',c:'s',ru:'Буквально: каждая вещь красивая. Если нет буквы ş, пиши s.',w:'Her şey пишется раздельно. Здесь şey обычная вещь, а не пауза.'},
-{t:'pick',h:'Подруга советует фильм?',s:'Film nasıldı? Yani...',o:['Советует','Так себе фильм','Ещё не смотрела'],r:1,c:'y',w:'Yani с повисшей паузой значит “ну такое”. Дальше можно не расспрашивать.'}];
-var done,okN;
-function tk(){done=0;okN=0;window.tkErr={};$('#tasks').innerHTML=TK.map(function(q,i){var b='',S=q.s?'<div class="sent" lang="tr">'+q.s.replace('{}','<span class="gapx">&nbsp;</span>')+'</div>':'',L=q.tr?' lang="tr"':'';
-if(q.t==='pick')b=S+'<div class="pick">'+q.o.map(function(o,j){return '<button data-j="'+j+'"'+L+'>'+o+'</button>'}).join('')+'</div>';
-if(q.t==='type')b=S+'<p class="grey">'+q.ru+'</p><form class="row"><input lang="tr" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Твой ответ" placeholder="Твой ответ"><button class="btn blk">Проверить</button></form>';
-if(q.t==='build')b='<div class="slot pick w" lang="tr"></div><div class="pick w bank" lang="tr">'+q.b.map(function(w){return '<button>'+w+'</button>'}).join('')+'</div><div><button class="btn blk chk" disabled>Проверить</button></div>';
-if(q.t==='tap')b='<div class="pick w" lang="tr">'+q.ws.map(function(w,j){return '<button data-j="'+j+'">'+w+'</button>'}).join('')+'</div>';
-if(q.t==='sort')b='<p class="grey">Нажми на фразу, потом на корзину.</p><div class="pick bank w" lang="tr">'+q.ws.map(function(w){return '<button data-b="'+w[1]+'">'+w[0]+'</button>'}).join('')+'</div><div class="bins">'+['A','B'].map(function(z,k){return '<div class="'+z+'" data-b="'+z+'"><button class="btn blk">'+q.bn[k]+'</button><div class="pick w" lang="tr"></div></div>'}).join('')+'</div>';
-return '<article class="tk" data-i="'+i+'"><h3><span class="num">'+(i+1)+'</span><span>'+q.h+'</span></h3>'+b+'<div class="why" hidden role="status"></div></article>'}).join('');
-$$('.tk').forEach(bind);sc()}
-function sc(){$('#scN').textContent=okN;$('#scT').textContent=done<10?(done?'Сделано '+done+' из 10. Керем пока на свободе.':'Пока ноль. Керем тоже молчит.'):okN===10?'Десять из десяти. Тебя можно пускать на кухню без субтитров.':okN>=7?'Хорошо. Ошибки перечитай, там написано почему.':okN>=4?'Половина уже слышна. Вернись к шести словам и попробуй ещё раз.':'Бывает. Начни с раздела “Шесть слов по одному”, потом сюда.';$('#scR').hidden=done<10}
-function fin(el,q,ok){if(el.dataset.f)return;el.dataset.f=1;el.classList.add(ok?'ok':'no');var w=$('.why',el);w.hidden=false;w.innerHTML='<b class="v">'+(ok?'Верно':'Мимо')+'</b>'+q.w;done++;if(ok)okN++;$$('button,input',el).forEach(function(b){b.disabled=true});sc();
-if(G&&!RM){G.from($('.num',el),{scale:1.7,rotation:ok?-14:14,duration:.5,ease:'back.out(2.4)'});if(done===10)G.from('#scN',{yPercent:-30,scale:1.4,duration:.6,ease:'back.out(2)'})}if(window.ScrollTrigger)ScrollTrigger.refresh()}
-function fill(el,t,c){var g=$('.gapx',el);if(g){g.textContent=t;g.classList.add('k','k-'+c)}}
-function bind(el){var q=TK[+el.dataset.i];
-if(q.t==='pick'||q.t==='tap')$$('.pick button',el).forEach(function(b){b.onclick=function(){var ok=+b.dataset.j===q.r;$$('.pick button',el)[q.r].classList.add(q.t==='tap'&&!ok?'sel':'right');if(!ok)b.classList.add('wrong');if(q.o)fill(el,q.o[q.r],q.c);fin(el,q,ok)}});
-if(q.t==='type')$('form',el).onsubmit=function(e){e.preventDefault();var v=$('input',el).value.trim().toLowerCase();if(!v)return;fill(el,q.g,q.c);fin(el,q,q.a.indexOf(v)>-1)};
-if(q.t==='build'){var sl=$('.slot',el),bk=$('.bank',el),c=$('.chk',el);$$('.bank button',el).forEach(function(b){b.onclick=function(){(b.parentNode===bk?sl:bk).appendChild(b);c.disabled=sl.children.length<q.a.length;if(G&&!RM)G.fromTo(b,{scale:.84},{scale:1,duration:.4,ease:'back.out(2.2)'})}});c.onclick=function(){var got=$$('button',sl).map(function(b){return b.textContent});got.forEach(function(t,i){sl.children[i].classList.add(t===q.a[i]?'right':'wrong')});var ok=got.join(' ')===q.a.join(' ');if(!ok)q=Object.assign({},q,{w:'Правильно так: '+q.a.join(' ')+'? '+q.w});fin(el,q,ok)}}
-if(q.t==='sort'){var sel=null,bad=0,left=q.ws.length;$$('.bank button',el).forEach(function(b){b.onclick=function(){if(sel)sel.classList.remove('sel');sel=b;b.classList.add('sel')}});$$('.bins>div',el).forEach(function(z){$('.btn',z).onclick=function(){if(!sel)return;var ok=sel.dataset.b===z.dataset.b,t=ok?z:$('.bins .'+sel.dataset.b,el);sel.classList.remove('sel');sel.classList.add(ok?'right':'wrong');$('.pick',t).appendChild(sel);sel.onclick=null;if(!ok)bad++;sel=null;if(!--left)fin(el,q,!bad)}})}}
-tk();$('#scR').onclick=function(){tk();$('#zadaniya').scrollIntoView()};
-/* развязка */
-$('#curt').onclick=function(){$('#fin').classList.add('open');this.disabled=true;$('#finH').textContent='Бёрек съел Паша';$('#finT').innerHTML='Паша это кот. Крошки на рубашке Керема были от печенья, печенье он тоже отрицает.<br><br>Пашу допрашивать не стали. Он по-турецки не говорит.';if(G&&!RM){G.from('.catbig',{yPercent:40,duration:.9,delay:.35,ease:'back.out(1.5)'});G.from('#finH,#finT',{y:22,duration:.5,delay:.5,stagger:.1,ease:'power3.out'})}};
+/* картинки со словами */
+$$('.say2').forEach(function(b){b.onclick=function(){speak(b.dataset.say,b);if(G&&!RM)G.fromTo($('.pic',b),{scale:.86,rotation:-5},{scale:1,rotation:0,duration:.6,ease:'back.out(2.6)',overwrite:true})}});
+/* игра: что добавит Керем */
+var Q=[['stall','Керем тянет время','{}... ben görmedim.','Ну... я не видел.',['valla','şey','işte'],'şey'],
+['swear','Керем клянётся','{} yemedim.','Честно, не ел.',['hani','yani','valla'],'valla'],
+['shut','Керем закрывает тему','Yemedim {}!','Не ел, и всё тут!',['işte','şey','hani'],'işte'],
+['angry','Керем кричит','Yemedim {}!','Да не ел я!',['yani','şey','ya'],'ya'],
+['meh','Керем юлит','{}... yemedim.','Ну, в общем-то... не ел.',['yani','işte','hani'],'yani'],
+['calm','Керема спрашивают про обещанное','{} börek?','Ну и где бёрек?',['ya','hani','valla'],'hani']],qi=0,good=0,gm=$('#gm'),cu=$('#curt');
+var cap=function(w){return w==='işte'?'İşte':w[0].toUpperCase()+w.slice(1)};
+function ask(i){qi=i;var q=Q[i],st0=q[2][0]==='{';gm.className='gm gap';gm.dataset.mood=q[0];cu.disabled=true;$('#gD').innerHTML=Q.map(function(x,k){return '<i class="'+(k<i?'d':k===i?'c':'')+'"></i>'}).join('');
+$('#gH').textContent=q[1];$('#gS').innerHTML=q[2].replace('{}','<span class="gapx">&nbsp;</span>');$('#gR').textContent=q[3];$('#gP').hidden=true;$('#gN').hidden=true;$('#gV').textContent='';$('#gO').hidden=false;
+$('#gO').innerHTML=q[4].map(function(w){return '<button class="k-'+C[W.indexOf(w)]+'" data-w="'+w+'">'+(st0?cap(w):w)+'</button>'}).join('');
+$$('#gO button').forEach(function(b){b.onclick=function(){var ok=b.dataset.w===q[5],t=st0?cap(q[5]):q[5];if(ok)good++;$$('#gO button').forEach(function(x){x.disabled=true;x.classList.add(x.dataset.w===q[5]?'yes':'dim')});
+var g=$('#gS .gapx');g.textContent=t;g.className='k k-'+C[W.indexOf(q[5])];$('#gP').dataset.say=q[2].replace('{}',t);$('#gP').hidden=false;$('#gV').textContent=ok?'Верно. Почти поверили.':'Мимо. Тут '+q[5]+'.';$('#gD').children[i].className=ok?'d':'e';$('#gN').hidden=false;
+$('#gN').onclick=i<5?function(){ask(i+1)}:end;
+if(G&&!RM){popK($('#gS'));G.fromTo('#gm .c-k',{y:ok?-16:0,x:ok?0:-9},{y:0,x:0,duration:.5,ease:ok?'bounce.out':'elastic.out(1.4,.3)',overwrite:true,clearProps:'transform'})}}})}
+function end(){gm.classList.add('cat1','shut');gm.dataset.mood='calm';cu.disabled=false;$('#gD').innerHTML='';$('#gH').textContent=good+' из 6';$('#gS').textContent='';$('#gR').textContent='Занавес сам не откроется.';$('#gP').hidden=true;$('#gO').hidden=true;$('#gV').textContent='';$('#gN').hidden=true}
+cu.onclick=function(){gm.classList.remove('shut');cu.disabled=true;$('#gH').textContent='Бёрек съел кот';$('#gR').textContent='Его не спросили. Он по-турецки не говорит.';$('#gO').hidden=true;$('#gV').innerHTML='<a class="btn" href="#alterna">А ты заговоришь '+IC('go')+'</a> <button class="btn ghost" id="gA">Ещё раз '+IC('turn')+'</button>';$('#gA').onclick=function(){good=0;ask(0)};
+if(G&&!RM)G.from('#gm .catbig',{yPercent:40,duration:.9,delay:.3,ease:'back.out(1.5)'})};
+ask(0);
 /* анимации */
 window.countUp=function(els){els.forEach(function(el){var n=+el.dataset.n;if(!G||RM)return;var o={v:0};G.to(o,{v:n,duration:1.3,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 94%',once:true},onUpdate:function(){el.textContent=Math.round(o.v)}})})};
 function still(){G&&G.set(trk,{x:trk.parentNode.clientWidth/2-clipW()*4.5});if(!G)trk.style.transform='translateX('+(trk.parentNode.clientWidth/2-clipW()*4.5)+'px)';hero(4)}
@@ -528,14 +384,11 @@ var lp=function(t,trg){ScrollTrigger.create({trigger:trg,start:'top bottom',end:
 var tw;function run(){var w=clipW()*6;if(tw)tw.kill();tw=G.fromTo(trk,{x:trk.parentNode.clientWidth/2-w-clipW()*.1},{x:trk.parentNode.clientWidth/2-w*2-clipW()*.1,duration:19,ease:'none',repeat:-1,onUpdate:function(){place(+G.getProperty(trk,'x'))}})}
 run();var rw=innerWidth;addEventListener('resize',function(){if(innerWidth!==rw){rw=innerWidth;run()}});ScrollTrigger.create({trigger:'#tv',start:'top bottom',end:'bottom top',onToggle:function(s){tw&&(s.isActive?tw.play():tw.pause())}});
 G.from('.hero h1',{y:40,duration:.8,ease:'power3.out'});G.from('.hero .sub,.hero .cta',{y:26,duration:.8,delay:.1,stagger:.08,ease:'power3.out'});
-window.countUp($$('.facts b'));
 $$('.cat .tail').forEach(function(t){lp(G.fromTo(t,{rotation:-8},{rotation:14,duration:.9,repeat:-1,yoyo:true,ease:'sine.inOut',transformOrigin:'0% 100%'}),t.closest('section'))});
 $$('.boat').forEach(function(b){lp(G.fromTo(b,{x:-20},{x:150,duration:26,repeat:-1,yoyo:true,ease:'none'}),b.closest('section'))});
 ScrollTrigger.create({trigger:'#long',start:function(){return 'top '+(innerWidth<1080?72:90)+'px'},end:'bottom bottom',onUpdate:function(s){stage(Math.min(6,Math.floor(s.progress*7)))}});
-ScrollTrigger.create({trigger:'#talk',start:'top 62%',once:true,onEnter:function(){if(talk.dataset.u)return;dlg(0);G.delayedCall(1.5,function(){if(!talk.dataset.u)dlg(1)})}});
 $$('main h2').forEach(function(h){G.from(h,{y:40,duration:.8,ease:'power3.out',scrollTrigger:{trigger:h,start:'top 94%',once:true}})});
-['.dl','.exc article','.sheet>div','.algo li','.tk','.fl','#mv button','#cnt button','.wt button'].forEach(function(s){ScrollTrigger.batch(s,{start:'top 95%',once:true,onEnter:function(b){G.from(b,{y:44,duration:.6,stagger:.07,ease:'power3.out',clearProps:'transform'})}})});
-G.from('.morph em',{yPercent:-60,rotation:-14,duration:.55,stagger:.1,ease:'back.out(2.2)',scrollTrigger:{trigger:'.exc',start:'top 70%',once:true}});
+ScrollTrigger.batch('.wd6',{start:'top 96%',once:true,onEnter:function(b){G.from(b,{y:50,rotation:function(i){return i%2?3:-3},duration:.65,stagger:.09,ease:'back.out(1.5)',clearProps:'transform'})}});
 addEventListener('load',function(){ScrollTrigger.refresh()});if(document.fonts)document.fonts.ready.then(function(){ScrollTrigger.refresh()})}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',anim);else anim();
 })();
@@ -544,10 +397,10 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))},RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
 function pr(g,b){$$('button',g).forEach(function(x){x.setAttribute('aria-pressed',x===b)})}
 /* одна просьба, четыре громкости */
-var L=[[['Bir','dakika','bekler','misiniz?','Geliyorum.'],'Подождёте минуту? Я иду. Так говорит аудио к третьему уроку.',.16],
-[['Bir','dakika','bekle,','geliyorum.'],'Подожди минуту, иду. Вежливость ушла первой.',.36],
-[['Bi','dakika','bekle','*a:ya,','geliyorum.'],'Да подожди ты минуту, иду. Bir потерял букву, зато пришло ya.',.64],
-[['*a:Ya','bi','dakka,','geliyom','*i:işte!'],'Да минуту, иду я уже! Geliyorum стало geliyom, dakika стала dakka. В учебнике этого не было, в квартире напротив есть.',1]],bars=$('#bars');
+var L=[[['Bir','dakika','bekler','misiniz?','Geliyorum.'],'Подождёте минуту? Я иду.',.16],
+[['Bir','dakika','bekle,','geliyorum.'],'Подожди минуту, иду.',.36],
+[['Bi','dakika','bekle','*a:ya,','geliyorum.'],'Да подожди ты минуту, иду.',.64],
+[['*a:Ya','bi','dakka,','geliyom','*i:işte!'],'Да минуту, иду я уже! В учебнике было geliyorum, в квартире geliyom.',1]],bars=$('#bars');
 bars.innerHTML=Array(37).join('<i></i>');
 function loud(k){var l=L[k],t=$('#lT');pr($('#lB'),$$('#lB button')[k]);t.innerHTML=l[0].map(function(w){var m=w.match(/^\*(\w):(.+)$/);return m?'<span class="k k-'+m[1]+'">'+m[2]+'</span>':'<span>'+w+'</span>'}).join('');
 $('#lS').dataset.say=l[0].join(' ').replace(/\*\w:/g,'');$('#lR').textContent=l[1];
@@ -556,19 +409,15 @@ if(window.GG&&!RM)GG.from($$('span',t),{y:function(){return 14+k*10},rotation:fu
 $$('#lB button').forEach(function(b,k){b.onclick=function(){bars.dataset.u=1;loud(k)}});loud(0);
 /* ролик только по нажатию, без звука */
 var v=$('#vid');v.onclick=function(){if(v.classList.contains('go'))return;var o=document.createElement('video');o.muted=true;o.loop=true;o.playsInline=true;o.poster='media/v-cartoons.jpg';o.width=1000;o.height=476;o.src='media/v-cartoons.mp4';v.classList.add('go');$('img',v).replaceWith(o);var p=o.play();if(p)p.catch(function(){});v.setAttribute('aria-label','Ролик: каталог мультфильмов по уровням, без звука')};
-/* с какого уровня */
-var U=[[0,'Начинай с A0','Буквы, первые слова, первые фразы. Платформа A0⁠–⁠A2 так и устроена: сначала то, без чего остальное не держится.'],
-[1,'Похоже на A1','Чай заказан, знакомство состоялось. Дальше времена и окончания, всё ещё платформа A0⁠–⁠A2.'],
-[2,'Похоже на A2','То самое место, где застревают. Правила есть, слуха нет. Добирай аудирование и диалоги, а потом переходи на платформу B1⁠–⁠C1.'],
-[3,'Похоже на B1','Открывай сразу платформу B1⁠–⁠C1. К алфавиту можно не возвращаться никогда.'],
-[4,'Похоже на B2','Платформа B1⁠–⁠C1, верхние полки: фильмы, книги, подкасты без скидки на новичка.']];
-function lev(k){var u=U[k];pr($('#lo'),$$('#lo button')[k]);$$('#sl i').forEach(function(e,i){e.className=i===u[0]?'on':i<u[0]?'w':''});$('#lH').textContent=u[1];$('#lP').textContent=u[2];if(window.GG&&!RM)GG.fromTo($$('#sl i')[u[0]],{yPercent:-16},{yPercent:0,duration:.5,ease:'bounce.out',overwrite:true})}
-$$('#lo button').forEach(function(b,k){b.onclick=function(){lev(k)}});lev(2);
+/* ступеньки */
+var U=[['A0: merhaba и бёрек','Первые слова и первые фразы.'],['A1: чай уже заказываешь','Дальше времена и окончания.'],['A2: учебник да, люди нет','Тут и застревают. Добираем слух и диалоги.'],['B1: сериал с турецкими субтитрами','К алфавиту можно не возвращаться.'],['B2: говоришь, но с запинкой','Фильмы, книги и подкасты потруднее.'],['C1: кричишь на кухне наравне','Осталось найти, кто съел бёрек.']],sb=$$('#sl button');
+function lev(k){sb.forEach(function(e,i){e.className=i===k?'on':i<k?'w':'';e.setAttribute('aria-pressed',i===k)});$('#lH').textContent=U[k][0];$('#lP').textContent=U[k][1]+' Точный уровень и план покажет тест внутри.';if(window.GG&&!RM)GG.fromTo(sb[k],{yPercent:-14},{yPercent:0,duration:.5,ease:'bounce.out',overwrite:true})}
+sb.forEach(function(b,k){b.onclick=function(){lev(k)}});lev(2);
 document.addEventListener('DOMContentLoaded',function(){var G=window.GG;if(!G||RM)return;
-window.countUp($$('.prg b'));
+window.countUp($$('.n3 b'));
 ScrollTrigger.create({trigger:'.loud',start:'top 60%',once:true,onEnter:function(){[1,2,3].forEach(function(k){G.delayedCall(k*1.1,function(){if(!bars.dataset.u)loud(k)})})}});
-G.from('#sl i',{scaleY:0,transformOrigin:'50% 100%',duration:.6,stagger:.08,ease:'power3.out',scrollTrigger:{trigger:'#sl',start:'top 85%',once:true}});
-['.prg li','.gal .br','.rvs figure','.tl li','.acc details'].forEach(function(s){ScrollTrigger.batch(s,{start:'top 95%',once:true,onEnter:function(b){G.from(b,{y:40,duration:.6,stagger:.07,ease:'power3.out',clearProps:'transform'})}})});
+G.from('#sl button',{scaleY:0,transformOrigin:'50% 100%',duration:.6,stagger:.08,ease:'power3.out',scrollTrigger:{trigger:'#sl',start:'top 85%',once:true}});
+['.rvs figure','.tl li','.acc details'].forEach(function(s){ScrollTrigger.batch(s,{start:'top 95%',once:true,onEnter:function(b){G.from(b,{y:40,duration:.6,stagger:.07,ease:'power3.out',clearProps:'transform'})}})});
 G.from('.me img',{scale:1.12,ease:'none',scrollTrigger:{trigger:'.me',start:'top bottom',end:'top 25%',scrub:.5}});
 G.from('.tp',{x:innerWidth<760?8:22,rotation:1,transformOrigin:'0% 50%',ease:'none',scrollTrigger:{trigger:'.tic',start:'top 95%',end:'top 45%',scrub:.5}});
 $$('.acc details').forEach(function(d){d.addEventListener('toggle',function(){ScrollTrigger.refresh()})})});
