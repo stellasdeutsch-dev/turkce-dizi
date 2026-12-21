@@ -173,6 +173,60 @@ footer{background:#080808;color:#B5B5B8}footer .in{border-color:#2a2a2a;padding-
 .sheet{display:block;width:min(74%,330px);margin-inline:auto;rotate:-2.5deg;border:1px solid var(--line2);transition:rotate .35s var(--ease),translate .35s var(--ease)}.sheet:hover{rotate:0deg;translate:0 -6px}.sheet img{width:100%;height:auto}
 @media(min-width:760px){.let{grid-template-columns:repeat(6,minmax(0,1fr))}.let span{min-height:2.4em}.sm{grid-template-columns:1fr 1.15fr}.sm .fr{height:auto;min-height:420px}.smr{display:grid;grid-template-rows:auto 1fr}.sx{border-top:0}.sx button{min-height:60px}.sl3 button{padding:16px 22px}.tp5{grid-template-columns:repeat(5,minmax(0,1fr))}.tp5 button,.tp5 button:nth-child(n+4){grid-column:auto;min-height:58px;font-size:17px}.bub{padding:24px;min-height:0}.bub button{max-width:70%}.bub b{font-size:30px}.bub .av{width:74px;height:79px}.tease .in{grid-template-columns:minmax(0,1fr) auto;padding-block:30px}.tease p{font-size:34px}.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.sh .gap{margin-top:0}}
 @media(prefers-reduced-motion:reduce){.long{height:auto}}
+
+/* вернулось из длинной версии */
+.talk{border:1px solid var(--line2);background:rgba(255,255,255,.55)}
+.talk .tabs{border-width:0 0 1px}
+.dl{display:grid;grid-template-columns:48px minmax(0,1fr) 44px;gap:12px;align-items:center;padding:12px 14px;border-top:1px dashed var(--line);transition:background .2s}
+.dl:first-child{border-top:0}
+.dl:hover{background:#fff}
+.av{width:48px;height:51px}
+.dl i{font-style:normal;color:var(--grey);line-height:1.35;display:block}
+.talk.cut .k{color:transparent;background:repeating-linear-gradient(135deg,#B9BAC0 0 1px,transparent 1px 6px);box-shadow:inset 0 0 0 1px #B9BAC0}
+.verd{padding:16px 14px;border-top:1px solid var(--line2);background:var(--panel);min-height:5.6em}
+.mv{display:grid;gap:10px}
+.mv button{border:1px solid var(--dl);background:var(--night2);color:#fff;text-align:left;padding:18px 16px;display:grid;gap:10px;transition:background .2s,border-color .2s;min-width:0}
+.mv button:hover{background:#2a2b31;border-color:#85868c}
+.mv .nm{display:flex;align-items:baseline;gap:.22em;font:400 clamp(38px,11vw,60px)/1.1 var(--serif);letter-spacing:-.03em;white-space:nowrap}
+.mv .nm.rev{flex-direction:row-reverse;justify-content:flex-end}
+.mv .mean{line-height:1.35;min-height:2.7em;color:#D5D5D8}
+.mv .go{display:flex;gap:8px;align-items:center;font-weight:500;font-size:16px}
+.flips{display:grid;gap:10px}
+.fl{perspective:1100px;min-height:250px;display:grid}
+.fl .inn{display:grid;transform-style:preserve-3d;transition:transform .6s var(--ease)}
+.fl.on .inn{transform:rotateY(180deg)}
+.face{grid-area:1/1;backface-visibility:hidden;-webkit-backface-visibility:hidden;border:1px dashed var(--line2);padding:18px 16px;display:flex;flex-direction:column;gap:10px;background:var(--panel) var(--tex);position:relative;transition:background-color .2s}
+.face:before{content:"";position:absolute;right:0;top:0;border:9px solid;border-color:#000 #000 transparent transparent}
+.fl:hover .face{background-color:#ECEDF1}
+.face.bk,.fl:hover .face.bk{transform:rotateY(180deg);background-color:#fff}
+.face h3{padding-right:20px}
+.face .bad{font:400 31px/1.2 var(--serif);color:var(--err)}
+.face .bad s{text-decoration-thickness:2px}
+.face .turn{margin-top:auto;border:0;background:none;padding:0;min-height:44px;display:flex;align-items:center;gap:9px;font-weight:500;transition:color .2s}
+.face .turn:hover{color:var(--red)}
+.face .g{display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:10px;align-items:center;font:400 27px/1.2 var(--serif);letter-spacing:-.02em}
+.exc{display:grid;gap:10px}
+.exc article{border:1px solid var(--line2);background:rgba(255,255,255,.55);padding:18px 16px;display:grid;gap:10px;align-content:start;transition:background .2s}
+.exc article:hover{background:#fff}
+.morph{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;font:400 clamp(34px,9.4vw,50px)/1.1 var(--serif);letter-spacing:-.03em}
+.morph small{font:400 16px/1.3 var(--sans);letter-spacing:-.01em;color:var(--grey)}
+.morph em{font-style:normal;display:inline-block}
+.st1{border-bottom:4px solid var(--red)}
+.cnt6{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.cnt6 button{border:0;background:var(--w);color:#15161A;min-height:104px;padding:12px;display:flex;justify-content:space-between;align-items:flex-end;font:400 30px/1 var(--serif);letter-spacing:-.02em;transition:translate .2s var(--ease),filter .2s}
+.cnt6 button:hover{translate:0 -3px;filter:brightness(1.07)}
+.cnt6 button:active{translate:0 2px}
+.cnt6 b{font:400 60px/.8 var(--serif);letter-spacing:-.04em;font-variant-numeric:lining-nums}
+.cr{display:grid;gap:12px;margin-top:12px;align-items:center}
+.cr p{min-height:3em}
+.algo{display:grid;counter-reset:a}
+.algo li{counter-increment:a;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:center;padding:14px 0;border-top:1px dashed #44454b;font:400 clamp(21px,5.6vw,25px)/1.22 var(--serif);letter-spacing:-.015em}
+.algo li:before{content:counter(a);width:44px;height:44px;background:#fff;color:#000;display:grid;place-items:center;font:500 18px/1 var(--mono)}
+@media(min-width:760px) and (max-width:1079px){.mv .nm{font-size:42px}}
+@media(min-width:560px){.cnt6{grid-template-columns:repeat(3,1fr)}.cr{grid-template-columns:1fr auto}}
+@media(min-width:760px){.dl{grid-template-columns:64px minmax(0,1fr) 44px;padding:14px 22px;gap:20px}.av{width:64px;height:68px}.verd{padding:20px 22px;min-height:4.4em}.mv,.exc{grid-template-columns:1fr 1fr}.mv button{padding:24px}.flips{grid-template-columns:1fr 1fr}.exc article{padding:26px 24px}}
+@media(min-width:1080px){.mv{grid-template-columns:repeat(4,1fr)}.mv .nm{font-size:38px}.mv button{padding:22px 18px}.flips{grid-template-columns:repeat(3,1fr)}.cnt6 button{min-height:132px}}
+.dark .exc article{background:#1C1D21}
 .loud{border:1px solid var(--dl);background:var(--night2);min-width:0}.loud .tabs{border-width:0 0 1px}.loud .tabs button{font-size:15px;padding:8px 3px}
 .lw{display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:12px;align-items:center;padding:20px 14px 8px}.lt{font:500 clamp(28px,7.8vw,44px)/1.14 var(--serif);letter-spacing:-.025em;min-height:2.4em;display:flex;align-items:center;flex-wrap:wrap;align-content:center;gap:0 .24em}
 .bars{display:flex;align-items:center;gap:3px;height:84px;padding:0 14px}.bars i{flex:1;height:100%;background:#F3F3F2;transform:scaleY(.1);transition:transform .45s var(--ease),background .3s}
@@ -213,7 +267,7 @@ footer{background:#080808;color:#B5B5B8}footer .in{border-color:#2a2a2a;padding-
 
 <header class="top"><div class="wrap">
 <div class="bar"><a class="logo" href="#start"><img src="favicon.svg" width="28" height="28" alt="">Alterna</a>
-<nav aria-label="Разделы"><a href="#chto">Керем</a><a href="#slova">Шесть слов</a><a href="#smysly">18 смыслов</a><a href="#frazy">20 фраз</a><a href="#igra">Игра</a><a href="#alterna">Живая речь</a><a href="#uroven">Уровень</a></nav>
+<nav aria-label="Разделы"><a href="#chto">Керем</a><a href="#slova">Шесть слов</a><a href="#smysly">18 смыслов</a><a href="#frazy">20 фраз</a><a href="#oshibki">Ошибки</a><a href="#schet">Счётчик</a><a href="#igra">Игра</a><a href="#alterna">Живая речь</a><a href="#uroven">Уровень</a></nav>
 <button class="menu" aria-expanded="false" aria-controls="drop"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg><span>Разделы</span></button>
 <a class="btn blk" href="#cena">Вся Alterna</a>
 <div class="prog" aria-hidden="true"><i class="k-y"></i><i class="k-i"></i><i class="k-h"></i><i class="k-a"></i><i class="k-s"></i><i class="k-v"></i></div></div>
@@ -273,6 +327,11 @@ footer{background:#080808;color:#B5B5B8}footer .in{border-color:#2a2a2a;padding-
 <details class="fold"><summary>Как это читать: ş, ç, c, ı, ğ, ü <svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="let"><button class="say2" data-say="şey" aria-label="Послушать: şey"><b lang="tr">ş</b><span>ш</span><i><em lang="tr">şey</em> шей</i><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><button class="say2" data-say="çok" aria-label="Послушать: çok"><b lang="tr">ç</b><span>ч</span><i><em lang="tr">çok</em> чок</i><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><button class="say2" data-say="canım" aria-label="Послушать: canım"><b lang="tr">c</b><span>дж</span><i><em lang="tr">canım</em> джаным</i><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><button class="say2" data-say="kız" aria-label="Послушать: kız"><b lang="tr">ı</b><span>ы</span><i><em lang="tr">kız</em> кыз</i><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><button class="say2" data-say="dağ" aria-label="Послушать: dağ"><b lang="tr">ğ</b><span>тянет гласную</span><i><em lang="tr">dağ</em> даа</i><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><button class="say2" data-say="gün" aria-label="Послушать: gün"><b lang="tr">ü</b><span>как в “мюсли”</span><i><em lang="tr">gün</em> гюн</i><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button></div></details>
 </div></section>
 
+<section id="scena" data-nav="Что пропадает"><div class="wrap in">
+<div class="head"><h2>Куда они деваются</h2><p class="lead">Переводчик оставляет, кто кого убил. Кто при этом врёт, выбрасывает. Переключи.</p></div>
+<div class="talk gap" id="talk"><div class="tabs"><button aria-pressed="false">Как в субтитрах</button><button aria-pressed="true">Как на кухне</button></div><div id="dls"></div><p class="verd" id="verd" aria-live="polite"></p></div>
+</div></section>
+
 <section class="dark" id="smysly" data-nav="18 смыслов: по три у слова"><div class="wrap in">
 <div class="head"><h2>У каждого слова три лица</h2><p class="lead">Выбери слово, потом смысл. Керем покажет.</p></div>
 <div class="sm gap" id="sm" data-mood="calm"><div class="fr"><svg class="scn close" viewBox="262 136 280 200" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><path d="M-400-200H1200V700H-400z" fill="#1F5652"/><path d="M-400 300H1200v140H-400z" fill="#184643"/>
@@ -294,6 +353,33 @@ footer{background:#080808;color:#B5B5B8}footer .in{border-color:#2a2a2a;padding-
 <section id="frazy" data-nav="20 фраз с той же кухни"><div class="wrap in">
 <div class="head"><h2>20 фраз с той же кухни</h2><p class="lead">Нажми на реплику. Или запусти всю сценку.</p></div>
 <div class="chat gap"><div class="tp5" id="fT"></div><div class="bub" id="fL"></div><button class="btn blk" id="fP"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>Послушать сценку</button></div>
+</div></section>
+
+<section class="dark" id="mesto" data-nav="Место в фразе"><div class="wrap in">
+<div class="head"><h2>Слово переехало, и Керем уже другой</h2><p class="lead">Одно имя. Слово слева, потом справа. Нажми на карточку.</p></div>
+<div class="mv gap" id="mv"></div>
+<p class="gap grey">Слева слово открывает мысль. Справа закрывает: вздыхает, ставит точку.</p>
+</div></section>
+
+<section id="dvojniki" data-nav="Двойники"><div class="wrap in">
+<div class="head"><h2>Двойники</h2><p class="lead">Выглядят так же, играют другую роль.</p></div>
+<div class="exc gap">
+<article><div class="morph"><span lang="tr"><em>iş</em> + <em>te</em></span><small>iş это работа, -te это “на”</small></div><h3>İşte, который на работе</h3><div class="ex"><button class="say" data-say="Kerem bugün işte." aria-label="Послушать: Kerem bugün işte."><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><div><b class="tr" lang="tr">Kerem bugün <span class="k k-i">işte</span>.</b><i>Керем сегодня на работе.</i></div></div><p>Слушай ударение. “Вот” бьёт в начало: <b class="st1">İş</b>te. “На работе” бьёт в конец: iş<b class="st1">te</b>.</p></article>
+<article><div class="morph"><span lang="tr"><em class="k k-a">ya</em> çay <em class="k k-a">ya</em> kahve</span></div><h3>Ya, которых два</h3><div class="ex"><button class="say" data-say="Ya çay iç ya kahve." aria-label="Послушать: Ya çay iç ya kahve."><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><div><b class="tr" lang="tr"><span class="k k-a">Ya</span> çay iç <span class="k k-a">ya</span> kahve.</b><i>Пей или чай, или кофе.</i></div></div><p>Два ya подряд никого не ругают. Они предлагают выбрать.</p></article>
+<article><div class="morph"><span lang="tr">bir <em class="k k-s">şey</em></span><small>одна вещь, что-то</small></div><h3>Şey, который вещь</h3><div class="ex"><button class="say" data-say="Güzel bir şey aldım." aria-label="Послушать: Güzel bir şey aldım."><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><div><b class="tr" lang="tr">Güzel bir <span class="k k-s">şey</span> aldım.</b><i>Я тут купил кое-что красивое.</i></div></div><p>Паузы нет, рядом bir, her или hiçbir. Значит, это обычное слово “вещь”, и никто время не тянет.</p></article>
+<article><div class="morph"><span lang="tr">valla<em>hi</em></span></div><h3>Vallahi, старший брат</h3><div class="ex"><button class="say" data-say="Vallahi yemedim!" aria-label="Послушать: Vallahi yemedim!"><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><div><b class="tr" lang="tr"><span class="k k-v">Vallahi</span> yemedim!</b><i>Клянусь, я не ел!</i></div></div><p>Полная форма, в ней уже клятва. Valla говорят про погоду. Vallahi говорят, когда бёрек был последний.</p></article>
+</div>
+</div></section>
+
+<section id="oshibki" data-nav="Где ошибаются"><div class="wrap in">
+<div class="head"><h2>Где наши попадаются</h2><p class="lead">Ставить их можно куда угодно. Только потом на тебя смотрят. Переверни карточку.</p></div>
+<div class="flips gap" id="flips"></div>
+</div></section>
+
+<section class="dark" id="schet" data-nav="Счётчик для серии"><div class="wrap in">
+<div class="head"><h2>Положи телефон рядом с сериалом</h2><p class="lead">Включи серию без субтитров. Услышал слово, нажми.</p></div>
+<div class="gap"><div class="cnt6" id="cnt" lang="tr"></div><div class="cr"><p id="cntT" aria-live="polite">Пока тихо. Включай серию.</p><button class="btn ghost" id="cntR">Обнулить <svg class="ic" aria-hidden="true"><use href="#i-turn"/></svg></button></div></div>
+<ol class="algo gap"><li>Возьми две минуты любой серии.</li><li>Без субтитров считай только эти шесть слов.</li><li>Включи субтитры и сравни: чего там не хватает.</li><li>Повтори одну фразу вслух. С той же обидой в голосе.</li></ol>
 </div></section>
 
 <section class="dark" id="igra" data-nav="Игра: что скажет Керем"><div class="wrap in">
@@ -425,6 +511,33 @@ function talk(i,q){run1++;$('#fL').innerHTML=FR[i][1].map(function(r){return '<b
 $$('#fL button').forEach(function(b){b.onclick=function(){run1++;speak(b.dataset.say,b)}});if(G&&!RM&&!q)$$('#fL button').forEach(function(b,k){G.from(b,{x:b.className==='r'?60:-60,duration:.5,delay:k*.12,ease:'back.out(1.6)',clearProps:'transform'})})}
 $$('#fT button').forEach(function(b,i){b.onclick=function(){press($('#fT'),b);talk(i)}});talk(0,true);
 $('#fP').onclick=function(){var id=++run1,bs=$$('#fL button'),k=0;(function next(){if(id!==run1||k>=bs.length)return;var b=bs[k++];speak(b.dataset.say,b,function(){setTimeout(next,260)});if(G&&!RM)G.fromTo(b,{scale:.95},{scale:1,duration:.4,ease:'back.out(3)',clearProps:'transform'})})()};
+/* сцена с субтитрами и без */
+var tlk=$('#talk');
+$('#dls').innerHTML=D.map(function(d){return '<div class="dl">'+AV[d[0]]+'<div><b class="tr" lang="tr">'+ch(d[1])+'</b><i></i></div>'+sayB(pl(d[1]))+'</div>'}).join('');
+function dlg(live){tlk.classList.toggle('cut',!live);press($('.tabs',tlk),$$('.tabs button',tlk)[live?1:0]);$$('.dl i',tlk).forEach(function(e,i){e.textContent=live?D[i][3]:D[i][2]});
+$('#verd').textContent=live?'Шесть слов вернулись. Мать злится, Элиф припоминает, Керем тянет время и клянётся. Теперь видно, кого допрашивать.':'Шесть вежливых людей обсуждают выпечку. Никто не виноват.';if(live)popK(tlk)}
+$$('.tabs button',tlk).forEach(function(b,i){b.onclick=function(){tlk.dataset.u=1;dlg(i)}});dlg(1);
+/* одно имя, слово слева или справа */
+var M=[['i','İşte','Kerem.','Вот Керем.','işte.','Ну, Керем. Что с него взять.'],['a','Ya','Kerem!','Ну Керем!','ya...','Ох, Керем...'],['y','Yani','Kerem?','То есть Керем? Это он?','yani.','В общем, Керем.'],['s','Şey...','Kerem...','Э-э... Керем... Можно тебя?','şey...','Керем, он... как бы это сказать.']];
+$('#mv').innerHTML=M.map(function(m){return '<button data-r="0"><span class="nm" lang="tr"></span><span class="mean"></span><span class="go">'+IC('turn')+'Переставить</span></button>'}).join('');
+function mv(b,m,r){b.dataset.r=r;$('.nm',b).innerHTML=r?'<span class="nn">Kerem</span><span class="k k-'+m[0]+'">'+m[4]+'</span>':'<span class="k k-'+m[0]+'">'+m[1]+'</span><span class="nn">'+m[2]+'</span>';$('.mean',b).textContent=r?m[5]:m[3]}
+$$('#mv button').forEach(function(b,i){var m=M[i];mv(b,m,0);b.onclick=function(){var r=b.dataset.r==='1'?0:1,a=$('.k',b).getBoundingClientRect().left,n=$('.nn',b).getBoundingClientRect().left;mv(b,m,r);if(G&&!RM){var k=$('.k',b),q=$('.nn',b);G.from(k,{x:a-k.getBoundingClientRect().left,y:-26,duration:.55,ease:'power3.inOut'});G.from(q,{x:n-q.getBoundingClientRect().left,duration:.55,ease:'power3.inOut'})}}});
+/* ошибки */
+var F=[['Ищут туалет через hani','Hani tuvalet?','Hani спрашивает про обещанное. Туалет тебе никто не обещал. Где что находится, спрашивает nerede.','Tuvalet nerede?','Где туалет?'],
+['Думают, что ya это “я”','Ya Anna.','Турок слышит: “Ну Анна!” И смотрит, что Анна натворила. “Я” по-турецки ben.','Ben Anna.','Я Анна.'],
+['Говорят valla начальнику','Valla bilmiyorum.','На кухне можно. В банке и на работе звучит так, будто ты всё ещё на кухне.','Maalesef bilmiyorum.','К сожалению, не знаю.'],
+['Зовут официанта через ya','Ya, bakar mısınız?','Вежливое mısınız не спасает, ya уже обиделось. С незнакомыми начинай с pardon.','Pardon, bakar mısınız?','Простите, можно вас?'],
+['Пишут şey слитно','Herşey güzel.','Şey всегда отдельно: bir şey, her şey, hiçbir şey. Турки сами тут ошибаются, но нам не простят.','Her şey güzel.','Всё хорошо.'],
+['Ставят yani в каждую паузу','Yani ben yani gelemem yani.','Одного на фразу хватает. С тремя ты похож на Керема в первые минуты допроса.','Yani gelemem.','В общем, я не смогу прийти.']];
+$('#flips').innerHTML=F.map(function(f){return '<div class="fl"><div class="inn"><div class="face"><h3>'+f[0]+'</h3><p class="bad" lang="tr"><s>'+f[1]+'</s></p><button class="turn">'+IC('turn')+'Как надо</button></div><div class="face bk" inert><div class="g"><span lang="tr">'+f[3]+'</span>'+sayB(f[3])+'</div><p class="grey">'+f[4]+'</p><p>'+f[2]+'</p><button class="turn">'+IC('turn')+'Обратно</button></div></div></div>'}).join('');
+$$('.fl').forEach(function(f){var s=$$('.face',f);$$('.turn',f).forEach(function(b,k){b.onclick=function(){f.classList.toggle('on',!k);s[0].inert=!k;s[1].inert=!!k;$('.turn',s[k?0:1]).focus({preventScroll:true})}})});
+/* счётчик для серии */
+var N;try{N=JSON.parse(localStorage.getItem('dizi6'))}catch(e){}if(!Array.isArray(N)||N.length!==6)N=[0,0,0,0,0,0];
+$('#cnt').innerHTML=W.map(function(w,i){return '<button class="k-'+C[i]+'" aria-label="Услышал '+w+'"><span>'+w+'</span><b></b></button>'}).join('');
+function cnt(j){$$('#cnt b').forEach(function(b,i){b.textContent=N[i]});var sum=N.reduce(function(a,b){return a+b},0),mx=N.indexOf(Math.max.apply(0,N));
+$('#cntT').textContent=!sum?'Пока тихо. Включай серию.':sum<5?'Всего: '+sum+'. Разогреваются.':'Всего: '+sum+'. Чаще всех '+W[mx]+'. '+['Кто-то много объясняет.','Кто-то закрыл тему. Несколько раз.','Кому-то что-то обещали.','Там кричат.','Там что-то скрывают.','Там кого-то подозревают.'][mx];
+try{localStorage.setItem('dizi6',JSON.stringify(N))}catch(e){}if(j>=0&&G&&!RM)G.fromTo($$('#cnt b')[j],{yPercent:-45,scale:1.35},{yPercent:0,scale:1,duration:.4,ease:'back.out(2.4)',overwrite:true})}
+$$('#cnt button').forEach(function(b,i){b.onclick=function(){N[i]++;cnt(i)}});$('#cntR').onclick=function(){N=[0,0,0,0,0,0];cnt()};cnt();
 /* игра: что добавит Керем */
 var Q=[['stall','Керем тянет время','{}... ben görmedim.','Ну... я не видел.',['valla','şey','işte'],'şey','Şey держит паузу.'],
 ['swear','Керем клянётся','{} yemedim.','Честно, не ел.',['hani','yani','valla'],'valla','Valla просит поверить.'],
@@ -464,6 +577,8 @@ $$('main h2').forEach(function(h){G.from(h,{y:40,duration:.8,ease:'power3.out',s
 ScrollTrigger.create({trigger:'#sm',start:'top 60%',once:true,onEnter:function(){sense(0)}});ScrollTrigger.create({trigger:'.chat',start:'top 65%',once:true,onEnter:function(){talk(0)}});
 G.from('.sheet img',{rotation:9,y:60,duration:.9,ease:'back.out(1.4)',scrollTrigger:{trigger:'.sheet',start:'top 85%',once:true}});
 $$('details').forEach(function(d){d.addEventListener('toggle',function(){ScrollTrigger.refresh()})});
+ScrollTrigger.create({trigger:'#talk',start:'top 62%',once:true,onEnter:function(){if(tlk.dataset.u)return;dlg(0);G.delayedCall(1.5,function(){if(!tlk.dataset.u)dlg(1)})}});
+['.exc article','.fl','#mv button','#cnt button','.algo li'].forEach(function(s){ScrollTrigger.batch(s,{start:'top 95%',once:true,onEnter:function(b){G.from(b,{y:44,duration:.6,stagger:.07,ease:'power3.out',clearProps:'transform'})}})});
 ScrollTrigger.batch('.wd6',{start:'top 96%',once:true,onEnter:function(b){G.from(b,{y:50,rotation:function(i){return i%2?3:-3},duration:.65,stagger:.09,ease:'back.out(1.5)',clearProps:'transform'})}});
 addEventListener('load',function(){ScrollTrigger.refresh()});if(document.fonts)document.fonts.ready.then(function(){ScrollTrigger.refresh()})}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',anim);else anim();
